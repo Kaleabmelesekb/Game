@@ -1,0 +1,363 @@
+# category|difficulty 1-3|question|correct answer|wrong 1|wrong 2|wrong 3|optional note shown after answering
+ETH|1|What is the capital city of Ethiopia?|Addis Ababa|Dire Dawa|Gondar|Hawassa
+ETH|1|What is the currency of Ethiopia?|Birr|Shilling|Nakfa|Dinar
+ETH|1|Which grain is injera traditionally made from?|Teff|Wheat|Rice|Maize|Teff is a tiny grain that grows best in the Ethiopian highlands.
+ETH|1|Which country is believed to be the birthplace of coffee?|Ethiopia|Brazil|Colombia|Vietnam|Legend says a goat herder named Kaldi found coffee in Kaffa.
+ETH|1|Which city hosts the headquarters of the African Union?|Addis Ababa|Nairobi|Cairo|Johannesburg
+ETH|1|What are the colours of the Ethiopian flag, from top to bottom?|Green, yellow, red|Red, yellow, green|Green, white, red|Yellow, green, red
+ETH|1|How many months are in the Ethiopian calendar?|13|12|10|14|Twelve months of 30 days, plus Pagume with 5 or 6 days.
+ETH|1|Which Ethiopian runner won the Olympic marathon barefoot in Rome in 1960?|Abebe Bikila|Haile Gebrselassie|Mamo Wolde|Kenenisa Bekele
+ETH|1|What is the name of Ethiopia's flag carrier airline?|Ethiopian Airlines|Air Ethiopia|Abyssinian Air|Nile Air
+ETH|1|What is the name of the Ethiopian New Year?|Enkutatash|Timkat|Meskel|Genna|It falls on 11 September, or 12 September in a leap year.
+ETH|1|Which Ethiopian festival celebrates Epiphany?|Timkat|Meskel|Enkutatash|Fasika
+ETH|2|Which festival celebrates the finding of the True Cross?|Meskel|Timkat|Enkutatash|Genna
+ETH|1|What is the name of the famous 3.2-million-year-old fossil found in Ethiopia in 1974?|Lucy|Ardi|Selam|Turkana Boy
+ETH|2|In which region was Lucy discovered?|Afar|Tigray|Bale|Gambela|She was found at Hadar, in the Afar region.
+ETH|2|Which king is famous for the rock-hewn churches of Lalibela?|Lalibela|Menelik II|Tewodros II|Yohannes IV
+ETH|1|In what year did Ethiopia defeat Italy at the Battle of Adwa?|1896|1884|1936|1941
+ETH|1|Which emperor led Ethiopia to victory at Adwa?|Menelik II|Haile Selassie|Tewodros II|Yohannes IV
+ETH|2|Who was the last emperor of Ethiopia?|Haile Selassie I|Menelik II|Lij Iyasu|Tewodros II
+ETH|2|Which empress, with Menelik II, is credited with founding Addis Ababa?|Taytu Betul|Zewditu|Mentewab|Helena
+ETH|2|What does "Addis Ababa" mean in Amharic?|New flower|Big river|White house|Green hill
+ETH|2|Which river is the Grand Ethiopian Renaissance Dam built on?|Blue Nile|White Nile|Omo|Awash|The Blue Nile is called Abay in Amharic.
+ETH|1|Which lake is the source of the Blue Nile?|Lake Tana|Lake Ziway|Lake Hawassa|Lake Abaya
+ETH|2|What is the highest mountain in Ethiopia?|Ras Dashen|Mount Kenya|Mount Batu|Mount Zuqualla|Ras Dashen is about 4,550 metres high, in the Simien Mountains.
+ETH|2|Which mountains in northern Ethiopia are a UNESCO site and home to gelada monkeys?|Simien Mountains|Bale Mountains|Entoto Hills|Chercher Mountains
+ETH|2|Which Ethiopian region contains the Danakil Depression, one of the hottest places on Earth?|Afar|Amhara|Sidama|Harari
+ETH|2|Which volcano in the Danakil Depression has a long-lived lava lake?|Erta Ale|Mount Fantale|Mount Zuqualla|Mount Meru
+ETH|1|Which animal is Ethiopia's national football team nicknamed after?|Walia ibex|Lion|Leopard|Elephant|The Walia ibex lives only in the Simien Mountains.
+ETH|2|In which year did Ethiopia win the Africa Cup of Nations?|1962|1957|1970|1982|It is still Ethiopia's only title.
+ETH|2|Which Ethiopian runner is nicknamed "Yifter the Shifter"?|Miruts Yifter|Mamo Wolde|Abebe Bikila|Haile Gebrselassie|He won the 5,000 m and 10,000 m at the 1980 Olympics.
+ETH|2|Who won the Olympic marathon in both 1960 and 1964?|Abebe Bikila|Mamo Wolde|Haile Gebrselassie|Gezahegne Abera
+ETH|2|Which Ethiopian won the Olympic marathon in Mexico City in 1968?|Mamo Wolde|Abebe Bikila|Miruts Yifter|Gezahegne Abera
+ETH|2|Which Ethiopian won Olympic marathon gold in Sydney in 2000?|Gezahegne Abera|Haile Gebrselassie|Tsegaye Kebede|Abebe Bikila
+ETH|2|How many Olympic gold medals did Haile Gebrselassie win in the 10,000 metres?|2|1|3|4|He won in Atlanta 1996 and Sydney 2000.
+ETH|2|Which Ethiopian woman won the 10,000 m at the 1992 Olympics, the first Black African woman to win Olympic gold?|Derartu Tulu|Tirunesh Dibaba|Meseret Defar|Fatuma Roba
+ETH|2|Which Ethiopian man won both the 5,000 m and 10,000 m at the 2008 Beijing Olympics?|Kenenisa Bekele|Haile Gebrselassie|Tariku Bekele|Dejen Gebremeskel
+ETH|3|Which Ethiopian woman won both the 5,000 m and 10,000 m at the 2008 Olympics?|Tirunesh Dibaba|Meseret Defar|Derartu Tulu|Genzebe Dibaba
+ETH|2|Which famous runner started the Great Ethiopian Run in Addis Ababa?|Haile Gebrselassie|Abebe Bikila|Kenenisa Bekele|Derartu Tulu
+ETH|1|Which Ethiopian stew is made with chicken and hard-boiled eggs?|Doro wat|Shiro|Kitfo|Tibs
+ETH|2|Which Ethiopian dish is made from ground chickpeas or broad beans?|Shiro|Kitfo|Tibs|Genfo
+ETH|2|What is kitfo?|Minced beef, often served raw or lightly cooked|A honey wine|A flatbread|A lentil stew
+ETH|1|What is tej?|A honey wine|A coffee|A bread|A spice blend
+ETH|2|What is berbere?|A chili spice blend|A bread|A musical instrument|A traditional dress
+ETH|2|What is gursha?|Feeding someone by hand as a sign of friendship|A coffee cup|A wedding dress|A dance
+ETH|2|What does "buna" mean in Amharic?|Coffee|Bread|Water|Honey
+ETH|2|What is the traditional Ethiopian shoulder dance called?|Eskista|Tango|Samba|Dabke
+ETH|2|Which one-string instrument is a traditional Ethiopian fiddle?|Masinko|Krar|Washint|Kebero
+ETH|2|The krar is a type of what?|Lyre|Drum|Flute|Fiddle
+ETH|2|Which musician is called the father of Ethio-jazz?|Mulatu Astatke|Teddy Afro|Aster Aweke|Tilahun Gessesse
+ETH|3|Which script is used to write Amharic?|Ge'ez (Fidel)|Latin|Arabic|Cyrillic
+ETH|2|Which ancient language is still used in Ethiopian Orthodox church services?|Ge'ez|Latin|Aramaic|Coptic
+ETH|2|How many days does the Ethiopian month Pagume usually have?|5|30|7|10|It has 6 days in a leap year.
+ETH|2|The Ethiopian calendar is roughly how many years behind the Gregorian calendar?|7 to 8|1 to 2|12 to 13|20
+ETH|3|In Ethiopian time, what does the clock show at 7:00 a.m. Western time?|1:00|7:00|12:00|6:00|The Ethiopian day starts at sunrise, so 6 a.m. is 12:00.
+ETH|2|Which Ethiopian city is nicknamed the "Camelot of Africa" for its castles?|Gondar|Axum|Harar|Lalibela
+ETH|2|Which ancient kingdom is known for its tall granite obelisks?|Aksum|Kush|Mali|Zimbabwe
+ETH|2|Which walled city in eastern Ethiopia is a UNESCO site known for feeding hyenas?|Harar|Jimma|Bahir Dar|Mekelle
+ETH|2|Which city is the capital of the Sidama Region?|Hawassa|Jimma|Adama|Arba Minch
+ETH|2|Which Ethiopian city lies on the shore of Lake Tana?|Bahir Dar|Hawassa|Harar|Adama
+ETH|2|What is the Blue Nile Falls near Bahir Dar called in Amharic?|Tis Issat|Awash Falls|Gibe Falls|Shebelle Falls
+ETH|2|Which rare wolf-like animal lives in Ethiopia's highlands?|Ethiopian wolf|Grey wolf|Red fox|Dhole|It is one of the rarest canids in the world.
+ETH|2|Which primate of the Simien Mountains eats mostly grass?|Gelada|Gorilla|Lemur|Chimpanzee
+ETH|2|Which is the largest lake that lies entirely in Ethiopia?|Lake Tana|Lake Abaya|Lake Ziway|Lake Langano
+ETH|2|What is the long rift valley that runs through Ethiopia and East Africa called?|Great Rift Valley|Nile Delta|Congo Basin|Sahel
+ETH|2|Which river flows from the Ethiopian highlands into Lake Turkana?|Omo|Awash|Wabe Shebelle|Genale
+ETH|2|Which Ethiopian river ends in a lake in the Afar region instead of reaching the sea?|Awash|Omo|Blue Nile|Baro
+ETH|2|How many countries border Ethiopia?|6|4|8|5|Eritrea, Djibouti, Somalia, Kenya, South Sudan and Sudan.
+ETH|2|Which country became independent from Ethiopia in 1993?|Eritrea|Somalia|Djibouti|South Sudan
+ETH|3|In which year was Emperor Haile Selassie overthrown?|1974|1960|1991|1936
+ETH|3|What was the name of the military committee that took power in Ethiopia in 1974?|The Derg|The Junta|The Council|The Front
+ETH|3|In which year did the Derg government fall?|1991|1974|1995|2001
+ETH|2|Which Ethiopian leader won the Nobel Peace Prize in 2019?|Abiy Ahmed|Meles Zenawi|Mulatu Teshome|Hailemariam Desalegn
+ETH|2|Which Ethiopian emperor is revered by the Rastafari movement?|Haile Selassie|Menelik II|Tewodros II|Zara Yaqob
+ETH|2|What is the Ethiopian Orthodox Church also called?|Tewahedo Church|Catholic Church|Baptist Church|Anglican Church
+ETH|3|Which legendary queen is said to have visited King Solomon, in Ethiopian tradition?|Makeda, Queen of Sheba|Nefertiti|Cleopatra|Taytu
+ETH|3|Which ancient Ethiopian text tells the story of the Queen of Sheba and Menelik I?|Kebra Nagast|Fetha Nagast|Book of Enoch|Synaxarium
+ETH|2|What is the traditional white dress of Ethiopian women, with colourful borders, called?|Habesha kemis|Kente|Kimono|Sari
+ETH|2|What does "selam" mean in Amharic?|Peace or hello|Thank you|Goodbye|Coffee
+ETH|1|How do you say "thank you" in Amharic?|Ameseginalehu|Gracias|Merci|Asante
+ETH|2|What does "ishi" mean in Amharic?|OK|No|Water|Friend
+ETH|2|Which city is the capital of the Tigray Region?|Mekelle|Gondar|Axum|Adigrat
+ETH|2|What is Ethiopian Airlines' main hub airport?|Addis Ababa Bole|Lalibela|Dire Dawa|Gondar
+ETH|2|Ethiopia has the second largest population in which continent?|Africa|Asia|Europe|South America|Only Nigeria has more people in Africa.
+ETH|3|In which year was Ethiopian Airlines founded?|1945|1960|1935|1975
+ETH|3|Which UNESCO site in southern Ethiopia is known for stone-walled terraces of the Konso people?|Konso Cultural Landscape|Tiya|Lower Omo|Lalibela
+ETH|3|"Ardi" belongs to which genus of early human relatives?|Ardipithecus|Australopithecus|Homo|Paranthropus|Ardi lived about 4.4 million years ago.
+ETH|2|"Dinknesh" is the Amharic name of which famous fossil?|Lucy|Ardi|Selam|Mrs. Ples|It means "you are marvelous".
+ETH|2|Which Ethiopian Orthodox holiday is celebrated on 7 January?|Genna|Timkat|Meskel|Fasika
+ETH|2|What is the Ethiopian Orthodox Easter called?|Fasika|Timkat|Genna|Meskel
+ETH|2|What is the 10 km race held every year in Addis Ababa called?|Great Ethiopian Run|Addis Marathon|Nile Dash|Bole Sprint
+ETH|3|Which Ethiopian monarch moved the capital to Entoto before Addis Ababa was founded?|Menelik II|Tewodros II|Yohannes IV|Haile Selassie
+ETH|2|Which Ethiopian city is home to the Saint George football club?|Addis Ababa|Bahir Dar|Hawassa|Jimma
+AFR|1|What is the longest river in Africa?|Nile|Congo|Niger|Zambezi
+AFR|1|Which is the largest desert in Africa?|Sahara|Kalahari|Namib|Danakil
+AFR|1|What is the highest mountain in Africa?|Kilimanjaro|Mount Kenya|Ras Dashen|Mount Stanley
+AFR|1|In which country is Mount Kilimanjaro?|Tanzania|Kenya|Uganda|Rwanda
+AFR|1|Which African country has the largest population?|Nigeria|Ethiopia|Egypt|South Africa
+AFR|2|Which is the largest country in Africa by area?|Algeria|Sudan|DR Congo|Libya
+AFR|2|Which waterfall on the Zambezi River lies between Zambia and Zimbabwe?|Victoria Falls|Blue Nile Falls|Murchison Falls|Iguazu Falls
+AFR|2|Who became South Africa's first Black president in 1994?|Nelson Mandela|Thabo Mbeki|Jacob Zuma|Desmond Tutu
+AFR|2|Which was the first sub-Saharan African country to win independence from colonial rule, in 1957?|Ghana|Nigeria|Kenya|Tanzania
+AFR|2|Who was Ghana's first president?|Kwame Nkrumah|Julius Nyerere|Jomo Kenyatta|Patrice Lumumba
+AFR|1|What is the largest island of Africa?|Madagascar|Zanzibar|Mauritius|Seychelles
+AFR|2|Which animals live wild only on Madagascar?|Lemurs|Gorillas|Giraffes|Zebras
+AFR|1|Which is the largest lake in Africa?|Lake Victoria|Lake Tanganyika|Lake Tana|Lake Malawi
+AFR|2|Which canal joins the Mediterranean Sea to the Red Sea?|Suez Canal|Panama Canal|Kiel Canal|Corinth Canal
+AFR|1|In which country are the Pyramids of Giza?|Egypt|Sudan|Libya|Morocco
+AFR|2|Which medieval ruler, famous for his great wealth, led the Mali Empire?|Mansa Musa|Sundiata Keita|Askia Muhammad|Shaka Zulu
+AFR|2|Which city in Mali was a famous centre of trade and learning?|Timbuktu|Lagos|Nairobi|Kampala
+AFR|1|In which country is the Serengeti National Park?|Tanzania|Kenya|Ethiopia|Botswana
+AFR|2|The Maasai Mara reserve is in which country?|Kenya|Tanzania|Uganda|Zambia
+AFR|2|Who won the Nobel Peace Prize in 2004 for her tree-planting Green Belt Movement?|Wangari Maathai|Ellen Johnson Sirleaf|Leymah Gbowee|Graca Machel
+AFR|2|Which Kenyan runner ran a marathon in under two hours in Vienna in 2019?|Eliud Kipchoge|Geoffrey Mutai|Wilson Kipsang|Dennis Kimetto|It was not an official record race.
+AFR|3|How many countries does Africa have (United Nations members)?|54|48|60|52
+AFR|2|Which is the smallest country on mainland Africa?|The Gambia|Rwanda|Togo|Djibouti
+AFR|2|Which African country became independent in 2011?|South Sudan|Eritrea|Namibia|Zimbabwe
+AFR|2|"Hakuna matata" in Swahili means what?|No worries|Good morning|Thank you|Welcome
+AFR|1|Which African language is widely spoken in Kenya and Tanzania?|Swahili|Amharic|Zulu|Hausa
+AFR|2|Which desert runs along the coast of Namibia?|Namib|Sahara|Kalahari|Danakil
+AFR|2|Which wildlife-rich delta lies in Botswana?|Okavango Delta|Nile Delta|Niger Delta|Zambezi Delta
+AFR|2|Which country was called Rhodesia until 1980?|Zimbabwe|Namibia|Malawi|Botswana
+AFR|2|Which Moroccan city is the country's largest?|Casablanca|Rabat|Marrakesh|Fez
+AFR|3|Which African country was founded by freed American slaves and became independent in 1847?|Liberia|Sierra Leone|Ghana|Gabon
+AFR|2|Which of these countries is crossed by the equator?|Kenya|Ethiopia|Egypt|Ghana
+AFR|2|Which Egyptian footballer became a Liverpool star after joining in 2017?|Mohamed Salah|Sadio Mane|Riyad Mahrez|Victor Osimhen
+AFR|2|Which country won the 2021 Africa Cup of Nations, played in 2022?|Senegal|Egypt|Cameroon|Algeria
+AFR|2|Which country won the 2023 Africa Cup of Nations, played in 2024?|Ivory Coast|Nigeria|Senegal|Egypt
+AFR|2|Which was the first African country to reach a World Cup semi-final, in 2022?|Morocco|Senegal|Ghana|Cameroon
+AFR|2|Which country hosted the 2010 FIFA World Cup?|South Africa|Nigeria|Egypt|Morocco|It was the first World Cup held in Africa.
+AFR|3|Which river is the second longest in Africa?|Congo|Niger|Zambezi|Orange
+AFR|2|Which animal is NOT one of the African "Big Five"?|Giraffe|Lion|Leopard|Rhino|The Big Five are lion, leopard, rhino, elephant and buffalo.
+WLD|1|What is the largest ocean on Earth?|Pacific Ocean|Atlantic Ocean|Indian Ocean|Arctic Ocean
+WLD|1|Which is the largest country in the world by area?|Russia|Canada|China|United States
+WLD|1|What is the smallest country in the world?|Vatican City|Monaco|Malta|San Marino
+WLD|1|Which continent has the most countries?|Africa|Asia|Europe|South America
+WLD|1|What is the tallest mountain on Earth above sea level?|Mount Everest|K2|Kilimanjaro|Mont Blanc
+WLD|2|What is the deepest known point in Earth's oceans?|Mariana Trench|Puerto Rico Trench|Java Trench|Tonga Trench
+WLD|1|Which line divides the Earth into northern and southern halves?|The Equator|The Prime Meridian|Tropic of Cancer|The Date Line
+WLD|2|Which world city lies on two continents?|Istanbul|Cairo|Moscow|Dubai
+WLD|2|Which river flows through Paris?|Seine|Thames|Rhine|Danube
+WLD|2|Which river flows through London?|Thames|Seine|Tiber|Elbe
+WLD|2|Which is the longest river in South America?|Amazon|Orinoco|Parana|Magdalena
+WLD|1|Which country is shaped like a boot?|Italy|Greece|Spain|Portugal
+WLD|2|Which sea is the saltiest, with the lowest land point on Earth on its shore?|Dead Sea|Red Sea|Black Sea|Caspian Sea
+WLD|2|Which is the deepest lake in the world?|Lake Baikal|Lake Superior|Lake Tanganyika|Lake Victoria
+WLD|2|Which is the largest hot desert in the world?|Sahara|Arabian Desert|Gobi|Kalahari
+WLD|2|Which country has the most people, as of 2024?|India|China|United States|Indonesia
+WLD|1|Which ocean lies between Africa and Australia?|Indian Ocean|Atlantic Ocean|Pacific Ocean|Arctic Ocean
+WLD|2|What is the largest island in the world?|Greenland|Madagascar|Borneo|New Guinea
+WLD|2|Which country has the longest coastline in the world?|Canada|Russia|Australia|Indonesia
+WLD|2|Which canal links the Atlantic and Pacific Oceans?|Panama Canal|Suez Canal|Kiel Canal|Erie Canal
+WLD|2|Which waterfall lies on the border of Canada and the USA?|Niagara Falls|Victoria Falls|Angel Falls|Iguazu Falls
+WLD|3|Which river flows through the most countries?|Danube|Nile|Amazon|Rhine|The Danube passes through 10 countries.
+WLD|2|Which country is known as the Land of the Rising Sun?|Japan|China|Thailand|South Korea
+WLD|2|Which is the coldest continent?|Antarctica|Asia|Europe|North America
+WLD|2|Which mountain range separates Europe from Asia?|Ural Mountains|Alps|Andes|Himalayas
+WLD|2|Which strait separates Europe from Africa at the western end of the Mediterranean?|Strait of Gibraltar|Bosphorus|Strait of Hormuz|Bering Strait
+WLD|2|Which is the largest rainforest in the world?|Amazon rainforest|Congo rainforest|Daintree rainforest|Borneo rainforest
+WLD|1|How many continents are there?|7|5|6|8
+WLD|2|Which two countries share the longest international land border?|Canada and the USA|Russia and China|India and Pakistan|Argentina and Chile
+WLD|2|Which sea lies between Europe and Africa?|Mediterranean Sea|Red Sea|Baltic Sea|Caspian Sea
+WLD|2|Which is the highest waterfall in the world?|Angel Falls|Niagara Falls|Victoria Falls|Tugela Falls
+WLD|2|Which desert in Chile is often called the driest place on Earth?|Atacama Desert|Mojave Desert|Gobi Desert|Namib Desert
+WLD|2|Which country has the most time zones when overseas territories are counted?|France|Russia|United States|China
+HIS|1|In what year did World War II end?|1945|1918|1939|1950
+HIS|1|In what year did World War I begin?|1914|1918|1905|1939
+HIS|1|Who was the first person to walk on the Moon?|Neil Armstrong|Buzz Aldrin|Yuri Gagarin|Michael Collins
+HIS|1|In which year did the Titanic sink?|1912|1905|1920|1898
+HIS|2|In what year did the Berlin Wall fall?|1989|1961|1991|1975
+HIS|2|Who was the first person in space?|Yuri Gagarin|Neil Armstrong|Alan Shepard|Valentina Tereshkova
+HIS|2|In which year did Christopher Columbus first reach the Americas?|1492|1415|1607|1519
+HIS|2|Which of the Seven Wonders of the Ancient World still stands today?|Great Pyramid of Giza|Hanging Gardens of Babylon|Colossus of Rhodes|Lighthouse of Alexandria
+HIS|2|Who was the first emperor of Rome?|Augustus|Julius Caesar|Nero|Constantine
+HIS|2|Which empire built the Colosseum?|Roman Empire|Greek Empire|Ottoman Empire|Byzantine Empire
+HIS|2|Who led Nazi Germany during World War II?|Adolf Hitler|Benito Mussolini|Joseph Stalin|Winston Churchill
+HIS|2|In which year did the Soviet Union collapse?|1991|1985|1989|2000
+HIS|2|Who led India's non-violent struggle for independence?|Mahatma Gandhi|Jawaharlal Nehru|Subhas Chandra Bose|B. R. Ambedkar
+HIS|2|In which year did India gain independence?|1947|1930|1950|1965
+HIS|2|Who was released from prison in 1990 after 27 years?|Nelson Mandela|Desmond Tutu|Steve Biko|Kwame Nkrumah
+HIS|2|Which document, sealed in 1215, limited the power of the English king?|Magna Carta|Bill of Rights|Domesday Book|Declaration of Independence
+HIS|2|Who introduced the movable-type printing press to Europe around 1440?|Johannes Gutenberg|Leonardo da Vinci|Isaac Newton|Galileo Galilei
+HIS|2|In which year was the United States Declaration of Independence adopted?|1776|1789|1812|1865
+HIS|2|Who gave the "I Have a Dream" speech in 1963?|Martin Luther King Jr.|Malcolm X|Frederick Douglass|Barack Obama
+HIS|2|Which queen of Egypt allied with both Julius Caesar and Mark Antony?|Cleopatra|Nefertiti|Hatshepsut|Taytu
+HIS|3|Who was Alexander the Great's teacher?|Aristotle|Plato|Socrates|Homer
+HIS|2|Which Carthaginian general crossed the Alps with elephants?|Hannibal|Scipio|Hamilcar|Julius Caesar
+HIS|2|Which explorer reached India by sea around Africa in 1498?|Vasco da Gama|Ferdinand Magellan|Christopher Columbus|Marco Polo
+HIS|2|In which year did Constantinople fall to the Ottomans?|1453|1204|1517|1066
+HIS|2|In which year did the Wright brothers make their first powered flight?|1903|1890|1914|1927
+HIS|2|In which year did the French Revolution begin?|1789|1776|1804|1815
+HIS|1|Which major war began in Europe in 1939?|World War II|World War I|The Cold War|The Crimean War
+HIS|2|What was the name of the satellite the Soviet Union launched in 1957?|Sputnik 1|Explorer 1|Vostok 1|Luna 2
+HIS|3|Which ancient civilization built Machu Picchu?|Inca|Aztec|Maya|Olmec
+HIS|3|Which ancient civilization built Chichen Itza?|Maya|Inca|Aztec|Olmec
+HIS|2|Which British prime minister was nicknamed the "Iron Lady"?|Margaret Thatcher|Theresa May|Winston Churchill|Clement Attlee
+HIS|3|Which treaty formally ended World War I with Germany in 1919?|Treaty of Versailles|Treaty of Paris|Treaty of Vienna|Treaty of Tordesillas
+HIS|3|Which leader founded the Mongol Empire?|Genghis Khan|Kublai Khan|Attila|Timur
+HIS|1|Who was the first President of the United States?|George Washington|Abraham Lincoln|Thomas Jefferson|John Adams
+HIS|2|Which US president issued the Emancipation Proclamation in 1863?|Abraham Lincoln|George Washington|Ulysses Grant|Andrew Jackson
+HIS|2|Which city was the capital of the Byzantine Empire?|Constantinople|Athens|Alexandria|Antioch
+SCI|1|What is the chemical formula of water?|H2O|CO2|O2|NaCl
+SCI|1|How many planets are in our solar system?|8|7|9|10
+SCI|1|Which planet is closest to the Sun?|Mercury|Venus|Mars|Earth
+SCI|1|Which planet is known as the Red Planet?|Mars|Jupiter|Saturn|Venus
+SCI|1|Which is the largest planet in our solar system?|Jupiter|Saturn|Neptune|Earth
+SCI|1|What do plants take in from the air to make food?|Carbon dioxide|Oxygen|Nitrogen|Hydrogen
+SCI|1|Which gas do humans need to breathe in to live?|Oxygen|Helium|Carbon dioxide|Hydrogen
+SCI|1|How many bones are in an adult human body?|206|180|250|300
+SCI|1|What is the hardest natural substance?|Diamond|Gold|Iron|Quartz
+SCI|2|What is the powerhouse of the cell?|Mitochondria|Nucleus|Ribosome|Golgi body
+SCI|2|What shape is a DNA molecule?|Double helix|Single strand|Triangle|Sphere
+SCI|2|What is the largest organ of the human body?|Skin|Liver|Brain|Lungs
+SCI|2|At what temperature does water boil at sea level?|100 °C|90 °C|120 °C|80 °C
+SCI|2|What is the closest star to Earth?|The Sun|Proxima Centauri|Sirius|Polaris
+SCI|2|Which planet is the hottest in our solar system?|Venus|Mercury|Mars|Jupiter|Venus is hotter than Mercury because of its thick atmosphere.
+SCI|2|Who developed the theory of general relativity?|Albert Einstein|Isaac Newton|Niels Bohr|Galileo Galilei
+SCI|2|Which force pulls objects towards the Earth?|Gravity|Magnetism|Friction|Inertia
+SCI|2|What is the unit of electric current?|Ampere|Volt|Ohm|Watt
+SCI|2|What is the unit of force?|Newton|Joule|Pascal|Watt
+SCI|2|Which gas makes up most of Earth's atmosphere?|Nitrogen|Oxygen|Carbon dioxide|Argon
+SCI|2|What is the pH of pure water?|7|0|14|1
+SCI|2|What do we call animals that eat only plants?|Herbivores|Carnivores|Omnivores|Insectivores
+SCI|2|Which planet is best known for its bright rings?|Saturn|Mars|Mercury|Venus
+SCI|2|Which vitamin can your body make from sunlight?|Vitamin D|Vitamin C|Vitamin A|Vitamin B12
+SCI|2|Which blood cells carry oxygen?|Red blood cells|White blood cells|Platelets|Plasma
+SCI|2|Who discovered penicillin?|Alexander Fleming|Louis Pasteur|Marie Curie|Robert Koch
+SCI|2|What is the centre of an atom called?|Nucleus|Electron|Proton|Shell
+SCI|3|Roughly how fast does light travel?|300,000 km per second|30,000 km per second|3,000 km per second|3 million km per second
+SCI|3|What is absolute zero in degrees Celsius?|-273.15 °C|-100 °C|-459.67 °C|0 °C
+SCI|2|Which scientist is famous for the laws of motion and gravity?|Isaac Newton|Albert Einstein|Charles Darwin|Nikola Tesla
+SCI|2|Who proposed the theory of evolution by natural selection?|Charles Darwin|Gregor Mendel|Louis Pasteur|Carl Linnaeus
+SCI|1|Which organ pumps blood around the body?|Heart|Lungs|Kidneys|Liver
+SCI|3|Which part of a human cell contains most of its DNA?|Nucleus|Cell membrane|Mitochondria|Vacuole
+SCI|2|What is the process plants use to make food from sunlight?|Photosynthesis|Respiration|Digestion|Fermentation
+SCI|2|Which gas do plants release during photosynthesis?|Oxygen|Carbon dioxide|Methane|Nitrogen
+SCI|2|What mainly causes the tides in the oceans?|The Moon's gravity|The wind|Ocean currents|Earthquakes
+SCI|2|What happens in a solar eclipse?|The Moon passes between the Earth and the Sun|The Earth passes between the Moon and the Sun|The Sun disappears for a day|A planet crosses the Moon
+SCI|2|How many chambers does the human heart have?|4|2|3|5
+SCI|3|Which scientist is best known for creating the periodic table?|Dmitri Mendeleev|Marie Curie|John Dalton|Antoine Lavoisier
+SCI|2|What is the Milky Way?|A galaxy|A planet|A star|A comet
+SCI|2|What is the study of earthquakes called?|Seismology|Meteorology|Volcanology|Astronomy
+SCI|1|How many colours are traditionally counted in a rainbow?|7|5|6|8
+SCI|2|Which hormone, made by the pancreas, controls blood sugar?|Insulin|Adrenaline|Thyroxine|Oestrogen
+SCI|2|Sound cannot travel through what?|A vacuum|Water|Steel|Air
+SCI|2|What is the Sun mostly made of?|Hydrogen and helium|Oxygen and nitrogen|Iron and nickel|Carbon and water
+NAT|1|What is the largest animal on Earth?|Blue whale|African elephant|Giraffe|Whale shark
+NAT|1|What is the fastest land animal?|Cheetah|Lion|Leopard|Horse
+NAT|1|What is the tallest animal in the world?|Giraffe|Elephant|Ostrich|Camel
+NAT|1|How many legs does a spider have?|8|6|10|4
+NAT|1|How many legs does an insect have?|6|8|4|10
+NAT|1|Which is the largest living bird?|Ostrich|Eagle|Emu|Albatross
+NAT|2|Which bird can fly backwards?|Hummingbird|Eagle|Sparrow|Pigeon
+NAT|1|What is a baby kangaroo called?|Joey|Cub|Calf|Pup
+NAT|2|What is a group of lions called?|Pride|Pack|Herd|Flock
+NAT|2|How many hearts does an octopus have?|3|1|2|8
+NAT|2|Which mammal can truly fly?|Bat|Flying squirrel|Sugar glider|Colugo
+NAT|1|What do giant pandas mainly eat?|Bamboo|Fish|Meat|Fruit
+NAT|2|Which is the largest species of big cat?|Tiger|Lion|Jaguar|Leopard
+NAT|2|What do camels store in their humps?|Fat|Water|Milk|Air
+NAT|2|Which tree species is the tallest in the world?|Coast redwood|Baobab|Oak|Cedar
+NAT|2|Which animal is famous for changing its colour?|Chameleon|Frog|Snail|Crab
+NAT|1|Which animal is often called the "king of the jungle"?|Lion|Tiger|Elephant|Gorilla|Lions actually live in grasslands, not jungles.
+NAT|2|Which is the largest coral reef system in the world?|Great Barrier Reef|Red Sea Reef|Belize Barrier Reef|Coral Triangle
+NAT|2|What is the change from a caterpillar to a butterfly called?|Metamorphosis|Migration|Hibernation|Pollination
+NAT|2|What is a group of fish called?|School|Pack|Herd|Pride
+NAT|2|Which mammal lays eggs?|Platypus|Kangaroo|Dolphin|Bat
+NAT|1|Which large African animal has tusks and a trunk?|Elephant|Rhino|Hippo|Giraffe
+NAT|2|Which is the largest species of penguin?|Emperor penguin|King penguin|Adelie penguin|Gentoo penguin
+NAT|1|What kind of animal is a dolphin?|Mammal|Fish|Reptile|Amphibian
+NAT|1|Which bird is a symbol of peace?|Dove|Eagle|Owl|Crow
+NAT|2|Which plant do we get chocolate from?|Cacao|Coffee|Tea|Vanilla
+NAT|2|Which mammal is known as the slowest?|Sloth|Koala|Panda|Hippo
+NAT|1|Which insect makes honey?|Bee|Ant|Wasp|Fly
+NAT|1|What are baby frogs called?|Tadpoles|Pups|Cubs|Chicks
+SPO|1|How many players from one team are on the pitch in a football match?|11|9|10|12
+SPO|1|Which country has won the most FIFA World Cups?|Brazil|Germany|Italy|Argentina|Brazil has won five.
+SPO|1|Which country won the 2022 FIFA World Cup?|Argentina|France|Croatia|Morocco
+SPO|2|Which country won the 2018 FIFA World Cup?|France|Croatia|Belgium|Brazil
+SPO|2|Which country won the 2014 FIFA World Cup?|Germany|Argentina|Netherlands|Brazil
+SPO|2|How long is a marathon?|42.195 km|40 km|45 km|21.1 km
+SPO|1|How often are the Summer Olympic Games held?|Every 4 years|Every 2 years|Every 3 years|Every year
+SPO|1|How many rings are on the Olympic flag?|5|4|6|7
+SPO|2|Which sprinter holds the 100 m world record of 9.58 seconds?|Usain Bolt|Carl Lewis|Justin Gatlin|Tyson Gay
+SPO|2|How many Grand Slam tournaments are there each year in tennis?|4|3|5|6
+SPO|2|On which surface is Wimbledon played?|Grass|Clay|Hard court|Carpet
+SPO|2|Which footballer is known as "CR7"?|Cristiano Ronaldo|Lionel Messi|Neymar|Kylian Mbappe
+SPO|1|Which country is Lionel Messi from?|Argentina|Spain|Brazil|Uruguay
+SPO|2|Which footballer scored the "Hand of God" goal in 1986?|Diego Maradona|Pele|Zinedine Zidane|Johan Cruyff
+SPO|2|Which boxer called himself "The Greatest"?|Muhammad Ali|Mike Tyson|Joe Frazier|George Foreman
+SPO|2|How many players from one team are on a basketball court?|5|6|7|11
+SPO|2|How many holes are played in a standard round of golf?|18|9|12|20
+SPO|2|Which sport uses a shuttlecock?|Badminton|Tennis|Squash|Table tennis
+SPO|1|In which sport would you score with a slam dunk?|Basketball|Volleyball|Rugby|Handball
+SPO|2|Which country hosted the 2016 Summer Olympics?|Brazil|China|United Kingdom|Japan
+SPO|2|Which city hosted the 2008 Summer Olympics?|Beijing|London|Athens|Sydney
+SPO|3|Which man has won the most Grand Slam singles titles in tennis history, as of 2024?|Novak Djokovic|Roger Federer|Rafael Nadal|Pete Sampras
+SPO|2|What is it called when a player scores three goals in one game?|A hat-trick|A triple|A treble shot|A trifecta
+SPO|2|Which Ivorian striker scored in the 2012 Champions League final for Chelsea?|Didier Drogba|Samuel Eto'o|Yaya Toure|Salomon Kalou
+SPO|2|How many points is a try worth in rugby union?|5|3|7|2
+SPO|1|In which sport do riders compete in the Tour de France?|Cycling|Running|Swimming|Rowing
+SPO|3|How many Ballon d'Or awards had Lionel Messi won by 2024?|8|7|6|5
+SPO|1|What colour card sends a football player off the pitch?|Red|Yellow|Blue|Green
+CUL|1|Which language has the most native speakers in the world?|Mandarin Chinese|English|Spanish|Hindi
+CUL|1|Which country is sushi from?|Japan|China|Korea|Thailand
+CUL|1|Which country is pizza from?|Italy|France|Spain|Greece
+CUL|2|Who painted the Mona Lisa?|Leonardo da Vinci|Michelangelo|Raphael|Vincent van Gogh
+CUL|2|Who painted "The Starry Night"?|Vincent van Gogh|Claude Monet|Pablo Picasso|Salvador Dali
+CUL|2|Who wrote "Romeo and Juliet"?|William Shakespeare|Charles Dickens|Mark Twain|Jane Austen
+CUL|1|Who wrote the Harry Potter books?|J. K. Rowling|Roald Dahl|J. R. R. Tolkien|C. S. Lewis
+CUL|2|How many keys does a standard piano have?|88|76|92|100
+CUL|2|How many strings does a standard guitar have?|6|4|5|8
+CUL|2|Which band from Liverpool sang "Hey Jude"?|The Beatles|The Rolling Stones|Queen|Pink Floyd
+CUL|2|Which country is reggae music from?|Jamaica|Cuba|Brazil|Nigeria
+CUL|2|Which singer is known as the "King of Pop"?|Michael Jackson|Elvis Presley|Prince|Justin Bieber
+CUL|2|"Gracias" means "thank you" in which language?|Spanish|Italian|French|German
+CUL|2|"Merci" means "thank you" in which language?|French|German|Spanish|Italian
+CUL|2|"Arigato" means "thank you" in which language?|Japanese|Korean|Chinese|Thai
+CUL|2|Which country is paella from?|Spain|Portugal|Mexico|Italy
+CUL|2|Which country is kimchi from?|Korea|Japan|China|Vietnam
+CUL|1|Which country are tacos from?|Mexico|Peru|Spain|Argentina
+CUL|2|Which Indian festival is known as the festival of colours?|Holi|Diwali|Eid|Navratri
+CUL|2|Which Indian festival is known as the festival of lights?|Diwali|Holi|Pongal|Onam
+CUL|2|Which ancient Greek poet is credited with the Odyssey?|Homer|Sophocles|Virgil|Plato
+CUL|3|Which composer wrote his Ninth Symphony while almost completely deaf?|Beethoven|Mozart|Bach|Chopin
+CUL|1|Which city is home to the Eiffel Tower?|Paris|Rome|London|Berlin
+CUL|1|Which city is home to the Statue of Liberty?|New York|Washington D.C.|Boston|Chicago
+CUL|3|Which Nigerian author wrote "Things Fall Apart"?|Chinua Achebe|Wole Soyinka|Chimamanda Ngozi Adichie|Ngugi wa Thiong'o
+CUL|3|Which Nigerian writer won the Nobel Prize in Literature in 1986?|Wole Soyinka|Chinua Achebe|Ben Okri|Buchi Emecheta
+CUL|1|Which studio created Mickey Mouse?|Disney|Pixar|DreamWorks|Warner Bros.
+CUL|2|Which country is Bollywood based in?|India|Pakistan|Bangladesh|Nepal
+CUL|2|Which Jamaican singer made "One Love" famous?|Bob Marley|Peter Tosh|Jimmy Cliff|Shaggy
+CUL|2|Which is the most popular drink in the world after water?|Tea|Coffee|Cola|Milk
+CUL|2|Which country is the birthplace of the Olympic Games?|Greece|Italy|Egypt|Turkey
+TEC|1|What does "WWW" stand for?|World Wide Web|World Wide Wire|Web World Wide|Wide World Web
+TEC|1|Who founded Microsoft with Paul Allen?|Bill Gates|Steve Jobs|Mark Zuckerberg|Elon Musk
+TEC|1|Who founded Facebook?|Mark Zuckerberg|Jack Dorsey|Larry Page|Jeff Bezos
+TEC|2|How many bits are in a byte?|8|4|16|10
+TEC|2|What does "CPU" stand for?|Central Processing Unit|Computer Personal Unit|Central Program Utility|Core Processing Union
+TEC|2|What does "RAM" stand for?|Random Access Memory|Read And Move|Rapid Access Module|Run All Memory
+TEC|1|Which company makes the iPhone?|Apple|Samsung|Google|Huawei
+TEC|1|Which company owns the Android operating system?|Google|Apple|Microsoft|Nokia
+TEC|2|Who created the Linux kernel?|Linus Torvalds|Bill Gates|Dennis Ritchie|Tim Berners-Lee
+TEC|2|Who invented the World Wide Web?|Tim Berners-Lee|Vint Cerf|Bill Gates|Steve Jobs
+TEC|2|Telebirr is a mobile money service from which Ethiopian company?|Ethio telecom|Safaricom|Commercial Bank of Ethiopia|Ethiopian Airlines
+TEC|2|M-Pesa mobile money started in which country?|Kenya|Tanzania|Ethiopia|Uganda
+TEC|2|What does "SMS" stand for?|Short Message Service|Simple Mail System|Smart Mobile Signal|Send My Text
+TEC|1|Which short-video app is owned by ByteDance?|TikTok|Snapchat|Vine|Twitch
+TEC|2|Which chat app was founded by Pavel Durov?|Telegram|WhatsApp|Signal|Viber
+TEC|2|What does "USB" stand for?|Universal Serial Bus|United System Board|Universal Signal Block|Unified Serial Base
+TEC|2|What does "HTML" stand for?|HyperText Markup Language|High Tech Modern Language|Hyper Transfer Mail Link|Home Tool Markup Language
+TEC|2|Which programming language is named after a British comedy group?|Python|Java|Ruby|Swift
+TEC|2|In which year was YouTube founded?|2005|1999|2010|2001
+TEC|1|What is the name of Apple's voice assistant?|Siri|Alexa|Cortana|Bixby
+TEC|3|What was the name of the first widely used graphical web browser, released in 1993?|Mosaic|Netscape|Internet Explorer|Chrome
+TEC|3|Who is the pseudonymous creator of Bitcoin?|Satoshi Nakamoto|Vitalik Buterin|Elon Musk|Hal Finney
+TEC|1|What does "AI" stand for?|Artificial Intelligence|Automatic Internet|Advanced Input|Applied Interface
+TEC|2|What does ".com" at the end of a web address usually mean?|Commercial|Community|Computer|Country
+TEC|2|Which country did emoji come from?|Japan|United States|South Korea|China
+TEC|1|Which company created the Windows operating system?|Microsoft|Apple|IBM|Google
+NAT|3|Which is the largest species of bear?|Polar bear|Grizzly bear|Brown bear|Giant panda
+NAT|3|Which bird is the fastest animal in a dive?|Peregrine falcon|Golden eagle|Swift|Ostrich|It can pass 300 km/h when it stoops on its prey.
+NAT|3|Which is the largest living species of lizard?|Komodo dragon|Nile monitor|Green iguana|Gila monster
+NAT|3|Which is the largest species of shark?|Whale shark|Great white shark|Tiger shark|Hammerhead shark|It is the biggest fish in the world and eats tiny plankton.

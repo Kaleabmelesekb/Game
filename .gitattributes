@@ -1,0 +1,7 @@
+# Legal text must be byte-identical everywhere: no line-ending conversion.
+legal-sources/** -text
+app/src/main/assets/laws/** -text
+*.pdf binary
+gradlew text eol=lf
+*.bat text eol=crlf
+*.jar binary
