@@ -1,5 +1,0 @@
-<resources>
-    <style name="Theme.Dust" parent="@android:style/Theme.DeviceDefault.NoActionBar.Fullscreen">
-        <item name="android:windowBackground">@color/launcher_background</item>
-    </style>
-</resources>
