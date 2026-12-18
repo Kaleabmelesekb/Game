@@ -15,7 +15,7 @@ A top-down open-world crime game for Android. Everything in it is original: the 
 
 ## Get the APK
 
-Every push to `main` runs the **Test and build** workflow. Open the latest run on the Actions tab, download the artifact `dust-city-debug-apk` and install the `.apk` on your phone (allow installs from your browser or file manager when Android asks).
+Every push to `main` builds the game. Open the **Releases** page of this repo on your phone, tap `dust-city.apk` under "Dust City (latest build)" and open it (allow installs from your browser when Android asks).
 
 ## Code
 
