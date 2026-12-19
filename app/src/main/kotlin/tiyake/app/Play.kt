@@ -35,6 +35,7 @@ import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.draw.alpha
 import androidx.compose.ui.draw.clip
+import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.text.font.FontFamily
 import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.text.style.TextAlign
@@ -134,70 +135,84 @@ fun PlayScreen(session: Session, onFinish: (Summary) -> Unit) {
     }
 
     val shownScore by animateIntAsState(score, tween(450), label = "score")
-    val catColor = T.category(q.category)
+    val secs = kotlin.math.ceil(timeLeft.toDouble()).toInt()
+    val low = timeLeft <= 5f
 
     Stage(sway = false) {
         Column(
             Modifier
                 .fillMaxSize()
                 .padding(horizontal = 20.dp)
-                .padding(top = 8.dp, bottom = 14.dp),
+                .padding(top = 6.dp, bottom = 14.dp),
         ) {
             Row(Modifier.fillMaxWidth(), verticalAlignment = Alignment.CenterVertically) {
                 Text(
-                    "✕",
-                    color = T.dim,
+                    "←",
+                    color = T.muted,
                     fontSize = 22.sp,
                     modifier = Modifier
-                        .clip(CircleShape)
+                        .clip(RoundedCornerShape(10.dp))
                         .clickable { onFinish(session.summary()) }
-                        .padding(horizontal = 10.dp, vertical = 6.dp),
+                        .padding(horizontal = 10.dp, vertical = 4.dp),
                 )
-                Spacer(Modifier.weight(1f))
-                if (session.mode == Mode.SURVIVAL) {
-                    Row(horizontalArrangement = Arrangement.spacedBy(6.dp), verticalAlignment = Alignment.CenterVertically) {
-                        val slots = maxOf(3, lives)
-                        for (i in 0 until slots) {
-                            Box(
-                                Modifier
-                                    .size(14.dp)
-                                    .clip(CircleShape)
-                                    .then(if (i < lives) Modifier.background(T.coral) else Modifier.border(2.dp, T.glassStrong, CircleShape)),
-                            )
+                Box(Modifier.weight(1f), contentAlignment = Alignment.Center) {
+                    if (session.mode == Mode.SURVIVAL) {
+                        Row(horizontalArrangement = Arrangement.spacedBy(6.dp), verticalAlignment = Alignment.CenterVertically) {
+                            val slots = maxOf(3, lives)
+                            for (i in 0 until slots) {
+                                Box(
+                                    Modifier
+                                        .size(8.dp)
+                                        .clip(CircleShape)
+                                        .then(if (i < lives) Modifier.background(T.ink) else Modifier.border(1.dp, T.borderStrong, CircleShape)),
+                                )
+                            }
                         }
+                    } else {
+                        val n = minOf(number, Session.DAILY_COUNT)
+                        Text(
+                            String.format(Locale.US, "%02d / %02d", n, Session.DAILY_COUNT),
+                            color = T.ink,
+                            fontSize = 12.sp,
+                            fontFamily = Mono,
+                            fontWeight = FontWeight.Medium,
+                            letterSpacing = 1.sp,
+                        )
                     }
-                } else {
-                    Text("${minOf(number, Session.DAILY_COUNT)} of ${Session.DAILY_COUNT}", color = T.ink, fontSize = 16.sp, fontWeight = FontWeight.Bold)
                 }
-                Spacer(Modifier.weight(1f))
-                Column(horizontalAlignment = Alignment.End) {
-                    Text(formatScore(shownScore), color = T.gold, fontSize = 24.sp, fontWeight = FontWeight.Black)
-                    if (streak >= 2) {
-                        Text(String.format(Locale.US, "×%.1f", session.multiplier()), color = T.dim, fontSize = 12.sp)
-                    }
-                }
+                Text(
+                    "${secs}s",
+                    color = if (low && phase == Phase.ASKING) T.crimson else T.muted,
+                    fontSize = 12.sp,
+                    fontFamily = Mono,
+                    fontWeight = FontWeight.Medium,
+                    textAlign = TextAlign.End,
+                    modifier = Modifier.width(40.dp),
+                )
             }
 
             Spacer(Modifier.height(10.dp))
-            TimerBar((timeLeft / limit).coerceIn(0f, 1f), phase == Phase.ASKING)
-            Spacer(Modifier.height(16.dp))
+            TimerBar((timeLeft / limit).coerceIn(0f, 1f), phase == Phase.ASKING, low)
+            Spacer(Modifier.height(24.dp))
 
             Column(
                 Modifier
                     .weight(1f)
                     .fillMaxWidth()
-                    .clip(RoundedCornerShape(26.dp))
-                    .background(T.glass)
-                    .verticalScroll(rememberScrollState())
-                    .padding(horizontal = 22.dp, vertical = 20.dp),
-                verticalArrangement = Arrangement.Center,
+                    .verticalScroll(rememberScrollState()),
             ) {
-                Row(verticalAlignment = Alignment.CenterVertically) {
-                    Box(Modifier.size(10.dp).clip(CircleShape).background(catColor))
-                    Spacer(Modifier.width(8.dp))
-                    Text(q.category.title, color = catColor, fontSize = 14.sp, fontWeight = FontWeight.Bold)
+                Row(Modifier.fillMaxWidth(), verticalAlignment = Alignment.CenterVertically) {
+                    Label(q.category.title)
+                    Spacer(Modifier.weight(1f))
+                    Text(
+                        formatScore(shownScore) + if (streak >= 2) String.format(Locale.US, "  ×%.1f", session.multiplier()) else "",
+                        color = T.muted,
+                        fontSize = 11.sp,
+                        fontFamily = Mono,
+                        letterSpacing = 0.5.sp,
+                    )
                 }
-                Spacer(Modifier.height(14.dp))
+                Spacer(Modifier.height(12.dp))
                 QuestionText(q.category, q.text)
                 Spacer(Modifier.height(14.dp))
                 Box(Modifier.fillMaxWidth().height(64.dp)) {
@@ -206,27 +221,29 @@ fun PlayScreen(session: Session, onFinish: (Summary) -> Unit) {
                             if (lastRight) {
                                 Text(
                                     "+" + formatScore(lastPoints) + if (lastBonus) "   +1 life" else "",
-                                    color = T.mint,
-                                    fontSize = 22.sp,
-                                    fontWeight = FontWeight.Black,
+                                    color = T.sage,
+                                    fontSize = 14.sp,
+                                    fontFamily = Mono,
+                                    fontWeight = FontWeight.Medium,
                                 )
                             } else {
                                 Text(
                                     (if (picked < 0) "Time is up. " else "Not quite. ") + "It is " + q.correctText,
-                                    color = T.coral,
-                                    fontSize = 16.sp,
-                                    fontWeight = FontWeight.Bold,
+                                    color = T.crimson,
+                                    fontSize = 14.sp,
+                                    fontWeight = FontWeight.Medium,
                                 )
                             }
                             if (q.note.isNotBlank()) {
-                                Text(q.note, color = T.dim, fontSize = 13.sp, lineHeight = 18.sp)
+                                Spacer(Modifier.height(2.dp))
+                                Text(q.note, color = T.muted, fontSize = 12.sp, lineHeight = 17.sp)
                             }
                         }
                     }
                 }
             }
 
-            Spacer(Modifier.height(14.dp))
+            Spacer(Modifier.height(10.dp))
             val bigOptions = q.category == Category.FLG && q.text.startsWith("Which of these")
             Column(verticalArrangement = Arrangement.spacedBy(10.dp)) {
                 for (i in q.options.indices) {
@@ -246,9 +263,11 @@ fun PlayScreen(session: Session, onFinish: (Summary) -> Unit) {
                 }
             }
 
-            Spacer(Modifier.height(12.dp))
-            Row(Modifier.fillMaxWidth(), horizontalArrangement = Arrangement.spacedBy(12.dp)) {
-                Lifeline("50:50", fifty, phase == Phase.ASKING && fifty > 0, Modifier.weight(1f)) { halve() }
+            Spacer(Modifier.height(14.dp))
+            Hairline()
+            Spacer(Modifier.height(14.dp))
+            Row(Modifier.fillMaxWidth(), horizontalArrangement = Arrangement.spacedBy(8.dp)) {
+                Lifeline("50/50", fifty, phase == Phase.ASKING && fifty > 0, Modifier.weight(1f)) { halve() }
                 if (session.mode == Mode.SURVIVAL) {
                     Lifeline("Skip", skips, phase == Phase.ASKING && skips > 0, Modifier.weight(1f)) { skip() }
                 }
@@ -267,10 +286,10 @@ private fun QuestionText(cat: Category, text: String) {
         Text(
             parts[0],
             color = T.ink,
-            fontSize = 22.sp,
-            lineHeight = 29.sp,
-            fontFamily = FontFamily.Serif,
-            fontWeight = FontWeight.Bold,
+            fontSize = 20.sp,
+            lineHeight = 27.sp,
+            fontWeight = FontWeight.Medium,
+            letterSpacing = (-0.4).sp,
         )
         Spacer(Modifier.height(10.dp))
         Text(parts[1].trim(), fontSize = 84.sp, lineHeight = 96.sp)
@@ -278,34 +297,22 @@ private fun QuestionText(cat: Category, text: String) {
         Text(
             text,
             color = T.ink,
-            fontSize = 24.sp,
-            lineHeight = 32.sp,
-            fontFamily = FontFamily.Serif,
-            fontWeight = FontWeight.Bold,
+            fontSize = 20.sp,
+            lineHeight = 27.sp,
+            fontWeight = FontWeight.Medium,
+            letterSpacing = (-0.4).sp,
         )
     }
 }
 
 @Composable
-private fun TimerBar(fraction: Float, running: Boolean) {
-    val color = when {
-        fraction > 0.5f -> T.mint
-        fraction > 0.25f -> T.gold
-        else -> T.coral
-    }
-    Box(
-        Modifier
-            .fillMaxWidth()
-            .height(8.dp)
-            .clip(RoundedCornerShape(4.dp))
-            .background(T.glass),
-    ) {
+private fun TimerBar(fraction: Float, running: Boolean, low: Boolean) {
+    Box(Modifier.fillMaxWidth().height(2.dp).background(T.border)) {
         Box(
             Modifier
                 .fillMaxWidth(fraction)
-                .height(8.dp)
-                .clip(RoundedCornerShape(4.dp))
-                .background(if (running) color else T.dim),
+                .height(2.dp)
+                .background(if (!running) T.dim else if (low) T.crimson else T.ink),
         )
     }
 }
@@ -314,62 +321,53 @@ private enum class TileState { OPEN, RIGHT, WRONG, DIM, GONE }
 
 @Composable
 private fun AnswerTile(letter: String, text: String, big: Boolean, state: TileState, onClick: () -> Unit) {
-    val bg by animateColorAsState(
-        when (state) {
-            TileState.RIGHT -> T.mint
-            TileState.WRONG -> T.coral
-            else -> T.glass
-        },
-        tween(180),
-        label = "tile",
-    )
-    val dark = state == TileState.RIGHT || state == TileState.WRONG
+    val accent = when (state) {
+        TileState.RIGHT -> T.sage
+        TileState.WRONG -> T.crimson
+        else -> null
+    }
+    val bg by animateColorAsState(accent?.copy(alpha = 0.10f) ?: T.surface, tween(160), label = "tile")
+    val line by animateColorAsState(accent?.copy(alpha = 0.50f) ?: T.border, tween(160), label = "line")
     Row(
         Modifier
             .fillMaxWidth()
-            .alpha(if (state == TileState.GONE) 0.18f else if (state == TileState.DIM) 0.5f else 1f)
-            .clip(RoundedCornerShape(18.dp))
-            .background(bg)
+            .alpha(if (state == TileState.GONE) 0.2f else if (state == TileState.DIM) 0.5f else 1f)
+            .card(RoundedCornerShape(12.dp), bg, line)
             .clickable(enabled = state == TileState.OPEN, onClick = onClick)
-            .padding(horizontal = 14.dp, vertical = if (big) 8.dp else 12.dp),
+            .padding(horizontal = 16.dp, vertical = if (big) 8.dp else 14.dp),
         verticalAlignment = Alignment.CenterVertically,
     ) {
-        Box(
-            Modifier
-                .size(32.dp)
-                .clip(CircleShape)
-                .background(if (dark) T.onGold.copy(alpha = 0.16f) else T.glassStrong),
-            contentAlignment = Alignment.Center,
-        ) {
-            Text(letter, color = if (dark) T.onGold else T.ink, fontSize = 15.sp, fontWeight = FontWeight.Black)
-        }
-        Spacer(Modifier.width(14.dp))
+        Text(letter, color = accent ?: T.muted, fontSize = 11.sp, fontFamily = Mono, modifier = Modifier.width(24.dp))
         if (big) {
             Text(text, fontSize = 40.sp, modifier = Modifier.weight(1f), textAlign = TextAlign.Center)
         } else {
             Text(
                 text,
-                color = if (dark) T.onGold else T.ink,
-                fontSize = 18.sp,
-                lineHeight = 23.sp,
-                fontWeight = FontWeight.SemiBold,
+                color = T.ink,
+                fontSize = 15.sp,
+                lineHeight = 20.sp,
                 modifier = Modifier.weight(1f),
             )
+        }
+        if (accent != null) {
+            Text(if (state == TileState.RIGHT) "✓" else "✕", color = accent, fontSize = 15.sp, fontWeight = FontWeight.Bold)
         }
     }
 }
 
 @Composable
 private fun Lifeline(label: String, count: Int, enabled: Boolean, modifier: Modifier, onClick: () -> Unit) {
-    Box(
+    Row(
         modifier
             .alpha(if (enabled) 1f else 0.35f)
-            .clip(RoundedCornerShape(50))
-            .background(T.glass)
+            .card(RoundedCornerShape(10.dp))
             .clickable(enabled = enabled, onClick = onClick)
             .padding(vertical = 11.dp),
-        contentAlignment = Alignment.Center,
+        horizontalArrangement = Arrangement.Center,
+        verticalAlignment = Alignment.CenterVertically,
     ) {
-        Text("$label  ×$count", color = T.ink, fontSize = 15.sp, fontWeight = FontWeight.Bold)
+        Text(label, color = Color(0xFFD4D4D8), fontSize = 11.sp, fontFamily = Mono)
+        Spacer(Modifier.width(8.dp))
+        Text(count.toString(), color = T.dim, fontSize = 10.sp, fontFamily = Mono)
     }
 }

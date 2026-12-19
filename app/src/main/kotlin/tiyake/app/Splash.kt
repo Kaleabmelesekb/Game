@@ -6,6 +6,10 @@ import androidx.compose.animation.core.Spring
 import androidx.compose.animation.core.spring
 import androidx.compose.animation.core.tween
 import androidx.compose.foundation.Canvas
+import androidx.compose.foundation.layout.width
+import androidx.compose.foundation.layout.fillMaxWidth
+import androidx.compose.foundation.layout.Box
+import androidx.compose.foundation.background
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Column
 import androidx.compose.foundation.layout.Row
@@ -56,43 +60,29 @@ fun SplashScreen(onDone: () -> Unit) {
         ) {
             Row(verticalAlignment = Alignment.Bottom) {
                 Text(
-                    "tiyake",
+                    "Tiyake",
                     color = T.ink,
-                    fontSize = 68.sp,
-                    fontWeight = FontWeight.Black,
-                    letterSpacing = (-2).sp,
+                    fontSize = 44.sp,
+                    fontWeight = FontWeight.SemiBold,
+                    letterSpacing = (-1.5).sp,
                     modifier = Modifier
                         .alpha(word.value)
-                        .graphicsLayer { translationY = (1f - word.value) * 40f },
+                        .graphicsLayer { translationY = (1f - word.value) * 24f },
                 )
                 Text(
                     "?",
-                    color = T.gold,
-                    fontSize = 68.sp,
-                    fontWeight = FontWeight.Black,
-                    modifier = Modifier.scale(mark.value).alpha(mark.value),
+                    color = T.dim,
+                    fontSize = 44.sp,
+                    fontWeight = FontWeight.SemiBold,
+                    modifier = Modifier.scale(0.6f + 0.4f * mark.value).alpha(mark.value),
                 )
             }
-            Spacer(Modifier.height(10.dp))
-            Text(
-                "Trivia that never runs out",
-                color = T.dim,
-                fontSize = 16.sp,
-                modifier = Modifier.alpha(tag.value),
-            )
-        }
-        Canvas(Modifier.fillMaxSize()) {
-            val w = size.width
-            val h = size.height
-            val x = -w * 0.5f + sweep.value * w * 2f
-            drawRect(
-                Brush.horizontalGradient(
-                    listOf(Color.Transparent, Color(0x22FFFFFF), Color.Transparent),
-                    startX = x - w * 0.25f,
-                    endX = x + w * 0.25f,
-                ),
-                size = androidx.compose.ui.geometry.Size(w, h),
-            )
+            Spacer(Modifier.height(14.dp))
+            Box(Modifier.width(120.dp).height(2.dp).background(T.border), contentAlignment = Alignment.CenterStart) {
+                Box(Modifier.fillMaxWidth(sweep.value).height(2.dp).background(T.ink))
+            }
+            Spacer(Modifier.height(14.dp))
+            Label("Trivia that never runs out", modifier = Modifier.alpha(tag.value))
         }
     }
 }

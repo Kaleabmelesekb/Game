@@ -6,7 +6,8 @@ import androidx.compose.animation.core.FastOutSlowInEasing
 import androidx.compose.animation.core.animateIntAsState
 import androidx.compose.animation.core.tween
 import androidx.compose.foundation.background
-import androidx.compose.foundation.clickable
+import androidx.compose.foundation.border
+import androidx.compose.foundation.layout.width
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Box
 import androidx.compose.foundation.layout.Column
@@ -44,91 +45,90 @@ fun ResultScreen(summary: Summary, newBest: Boolean, onAgain: () -> Unit, onHome
     val ctx = LocalContext.current
     var target by remember { mutableIntStateOf(0) }
     LaunchedEffect(Unit) { target = summary.score }
-    val shown by animateIntAsState(target, tween(1300, easing = FastOutSlowInEasing), label = "final")
+    val shown by animateIntAsState(target, tween(1100, easing = FastOutSlowInEasing), label = "final")
     val daily = summary.mode == Mode.DAILY
     val pct = if (summary.asked == 0) 0 else summary.correct * 100 / summary.asked
 
     Stage {
-        Column(
-            Modifier.fillMaxSize().padding(horizontal = 24.dp, vertical = 20.dp),
-            horizontalAlignment = Alignment.CenterHorizontally,
-        ) {
-            Spacer(Modifier.weight(0.7f))
+        Column(Modifier.fillMaxSize().padding(horizontal = 20.dp, vertical = 20.dp)) {
+            Spacer(Modifier.height(28.dp))
+            Label(if (daily) "Daily 10 complete" else "Session complete")
+            Spacer(Modifier.height(8.dp))
             Text(
-                if (daily) "Daily 10 done" else "Run over",
-                color = T.dim,
-                fontSize = 20.sp,
-                fontWeight = FontWeight.Bold,
+                if (daily) "Mixed topics" else (summary.category?.title ?: "Mixed topics"),
+                color = T.muted,
+                fontSize = 16.sp,
+                fontWeight = FontWeight.Medium,
             )
-            Spacer(Modifier.height(6.dp))
-            Text(formatScore(shown), color = T.gold, fontSize = 84.sp, fontWeight = FontWeight.Black, letterSpacing = (-2).sp)
-            Text("points", color = T.dim, fontSize = 16.sp)
-            if (newBest) {
-                Spacer(Modifier.height(14.dp))
+            Spacer(Modifier.height(24.dp))
+            Row(verticalAlignment = Alignment.Bottom) {
                 Text(
+                    formatScore(shown),
+                    color = T.ink,
+                    fontSize = 56.sp,
+                    fontFamily = Mono,
+                    fontWeight = FontWeight.SemiBold,
+                    letterSpacing = (-2).sp,
+                    lineHeight = 56.sp,
+                )
+                Spacer(Modifier.width(10.dp))
+                Text("pts", color = T.muted, fontSize = 14.sp, fontFamily = Mono, modifier = Modifier.padding(bottom = 6.dp))
+            }
+            if (newBest) {
+                Spacer(Modifier.height(12.dp))
+                Label(
                     "New best",
-                    color = T.onGold,
-                    fontSize = 16.sp,
-                    fontWeight = FontWeight.Black,
+                    color = T.sage,
                     modifier = Modifier
-                        .rotate(-4f)
-                        .clip(RoundedCornerShape(8.dp))
-                        .background(T.gold)
-                        .padding(horizontal = 14.dp, vertical = 6.dp),
+                        .border(1.dp, T.sage.copy(alpha = 0.5f), RoundedCornerShape(6.dp))
+                        .padding(horizontal = 8.dp, vertical = 4.dp),
+                    size = 10,
                 )
             }
             Spacer(Modifier.height(28.dp))
-            Row(Modifier.fillMaxWidth(), horizontalArrangement = Arrangement.SpaceEvenly) {
-                Stat(if (daily) "${summary.correct} of ${summary.asked}" else summary.asked.toString(), if (daily) "right" else "answered")
-                Stat("$pct%", "accuracy")
-                Stat(summary.bestStreak.toString(), "best streak")
+            Hairline()
+            Row(Modifier.fillMaxWidth().padding(vertical = 18.dp)) {
+                Stat(if (daily) "${summary.correct}/${summary.asked}" else summary.asked.toString(), if (daily) "Right" else "Answered", Modifier.weight(1f), false)
+                Stat("$pct%", "Accuracy", Modifier.weight(1f), true)
+                Stat(summary.bestStreak.toString(), "Best streak", Modifier.weight(1f), true)
             }
+            Hairline()
+            Spacer(Modifier.height(8.dp))
+            DetailRow("Correct", summary.correct.toString(), T.sage)
+            DetailRow("Incorrect", (summary.asked - summary.correct).coerceAtLeast(0).toString(), T.crimson)
             if (daily && summary.history.isNotEmpty()) {
-                Spacer(Modifier.height(24.dp))
-                Text(grid(summary), fontSize = 26.sp, textAlign = TextAlign.Center, lineHeight = 34.sp)
+                Spacer(Modifier.height(18.dp))
+                Text(grid(summary), fontSize = 22.sp, lineHeight = 30.sp)
             }
             Spacer(Modifier.weight(1f))
-            Box(
-                Modifier
-                    .fillMaxWidth()
-                    .clip(RoundedCornerShape(22.dp))
-                    .background(T.gold)
-                    .clickable(onClick = onAgain)
-                    .padding(vertical = 17.dp),
-                contentAlignment = Alignment.Center,
-            ) {
-                Text(if (daily) "Replay for fun" else "Play again", color = T.onGold, fontSize = 19.sp, fontWeight = FontWeight.Black)
+            Row(Modifier.fillMaxWidth(), horizontalArrangement = Arrangement.spacedBy(10.dp)) {
+                GhostButton("Share", Modifier.weight(1f)) { share(ctx, summary) }
+                GhostButton("Home", Modifier.weight(1f), onHome)
             }
             Spacer(Modifier.height(10.dp))
-            Row(Modifier.fillMaxWidth(), horizontalArrangement = Arrangement.spacedBy(10.dp)) {
-                Box(
-                    Modifier
-                        .weight(1f)
-                        .clip(RoundedCornerShape(22.dp))
-                        .background(T.glass)
-                        .clickable { share(ctx, summary) }
-                        .padding(vertical = 15.dp),
-                    contentAlignment = Alignment.Center,
-                ) { Text("Share", color = T.ink, fontSize = 17.sp, fontWeight = FontWeight.Bold) }
-                Box(
-                    Modifier
-                        .weight(1f)
-                        .clip(RoundedCornerShape(22.dp))
-                        .background(T.glass)
-                        .clickable(onClick = onHome)
-                        .padding(vertical = 15.dp),
-                    contentAlignment = Alignment.Center,
-                ) { Text("Home", color = T.ink, fontSize = 17.sp, fontWeight = FontWeight.Bold) }
-            }
+            PrimaryButton(if (daily) "Replay for fun" else "Play again", Modifier.fillMaxWidth(), onAgain)
         }
     }
 }
 
 @Composable
-private fun Stat(value: String, label: String) {
-    Column(horizontalAlignment = Alignment.CenterHorizontally) {
-        Text(value, color = T.ink, fontSize = 26.sp, fontWeight = FontWeight.Black)
-        Text(label, color = T.dim, fontSize = 13.sp)
+private fun Stat(value: String, label: String, modifier: Modifier, divider: Boolean) {
+    Row(modifier) {
+        if (divider) Box(Modifier.width(1.dp).height(40.dp).background(T.border))
+        Column(Modifier.padding(start = if (divider) 16.dp else 0.dp)) {
+            Label(label, size = 10)
+            Spacer(Modifier.height(4.dp))
+            Text(value, color = T.ink, fontSize = 18.sp, fontFamily = Mono, fontWeight = FontWeight.SemiBold)
+        }
+    }
+}
+
+@Composable
+private fun DetailRow(label: String, value: String, color: androidx.compose.ui.graphics.Color) {
+    Row(Modifier.fillMaxWidth().padding(vertical = 8.dp)) {
+        Text(label, color = T.muted, fontSize = 13.sp)
+        Spacer(Modifier.weight(1f))
+        Text(value, color = color, fontSize = 13.sp, fontFamily = Mono)
     }
 }
 
