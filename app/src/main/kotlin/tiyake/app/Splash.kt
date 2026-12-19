@@ -75,7 +75,7 @@ fun SplashScreen(onDone: () -> Unit) {
             }
             Spacer(Modifier.height(10.dp))
             Text(
-                "Ethiopian trivia that never runs out",
+                "Trivia that never runs out",
                 color = T.dim,
                 fontSize = 16.sp,
                 modifier = Modifier.alpha(tag.value),

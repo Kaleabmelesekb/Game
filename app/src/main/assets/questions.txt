@@ -361,3 +361,605 @@ NAT|3|Which is the largest species of bear?|Polar bear|Grizzly bear|Brown bear|G
 NAT|3|Which bird is the fastest animal in a dive?|Peregrine falcon|Golden eagle|Swift|Ostrich|It can pass 300 km/h when it stoops on its prey.
 NAT|3|Which is the largest living species of lizard?|Komodo dragon|Nile monitor|Green iguana|Gila monster
 NAT|3|Which is the largest species of shark?|Whale shark|Great white shark|Tiger shark|Hammerhead shark|It is the biggest fish in the world and eats tiny plankton.
+TRK|2|What is the capital of Australia?|Canberra|Sydney|Melbourne|Perth|Sydney is bigger, but Canberra was built in 1913 as a compromise between Sydney and Melbourne.
+TRK|2|What is the capital of Turkey?|Ankara|Istanbul|Izmir|Bursa|Istanbul is the biggest city, but Ankara has been the capital since 1923.
+TRK|2|What is the capital of Canada?|Ottawa|Toronto|Montreal|Vancouver
+TRK|2|What is the capital of Brazil?|Brasília|Rio de Janeiro|São Paulo|Salvador|Brasília was built in the 1950s and became the capital in 1960.
+TRK|2|What is the capital of Switzerland?|Bern|Zurich|Geneva|Basel
+TRK|2|What is the capital of New Zealand?|Wellington|Auckland|Christchurch|Hamilton
+TRK|2|What is the capital of Tanzania?|Dodoma|Dar es Salaam|Arusha|Mwanza|Dar es Salaam is the biggest city, but Dodoma is the official capital.
+TRK|3|What is the capital of Myanmar?|Naypyidaw|Yangon|Mandalay|Bago|The capital moved from Yangon to Naypyidaw in 2006.
+TRK|2|What is the capital of Nigeria?|Abuja|Lagos|Kano|Ibadan|The capital moved from Lagos to Abuja in 1991.
+TRK|2|What is the capital of Morocco?|Rabat|Casablanca|Marrakesh|Fez
+TRK|3|What is the capital of Kazakhstan?|Astana|Almaty|Shymkent|Karaganda|Almaty was the capital until 1997.
+TRK|2|What is the capital of Vietnam?|Hanoi|Ho Chi Minh City|Da Nang|Hue
+TRK|2|What is the capital of Pakistan?|Islamabad|Karachi|Lahore|Peshawar
+TRK|2|What is the capital of India?|New Delhi|Mumbai|Kolkata|Chennai
+TRK|3|What is the capital of Bolivia where the government sits?|La Paz|Sucre|Santa Cruz|Cochabamba|Sucre is the constitutional capital, but the government sits in La Paz.
+TRK|3|What is the capital of the Ivory Coast, according to its constitution?|Yamoussoukro|Abidjan|Bouake|San-Pedro
+TRK|3|Which city is the capital of Vietnam's neighbour Laos?|Vientiane|Luang Prabang|Pakse|Savannakhet
+TRK|2|Can the Great Wall of China be seen with the naked eye from the Moon?|No|Yes, easily|Only at night|Only in winter|It is long but very narrow, so it cannot be picked out from that far away.
+TRK|2|What colour is a plane's "black box" flight recorder usually painted?|Bright orange|Black|Red|Yellow|It is orange so that rescuers can find it.
+TRK|3|According to studies, how long can a goldfish remember things?|Months|3 seconds|10 seconds|1 minute|The "3-second memory" is a myth.
+TRK|3|Which part of the tongue tastes sweet?|Every part can|Only the tip|Only the back|Only the sides|The "tongue map" taught in schools is a myth.
+TRK|3|Why do bulls charge at a red cape?|The movement of the cape|The colour red|The smell of the cloth|The noise of the crowd|Cattle cannot see red as we do.
+TRK|3|About how tall was Napoleon Bonaparte?|About 1.69 m|About 1.50 m|About 1.40 m|About 1.55 m|He was about average height for a Frenchman of his time; the "short" idea came from mixed-up units and British cartoons.
+TRK|3|In which country were Panama hats first made?|Ecuador|Panama|Colombia|Peru|They got their name from the port where they were sold.
+TRK|2|Which is heavier: a kilo of feathers or a kilo of steel?|They weigh the same|The steel|The feathers|It depends on the weather
+TRK|2|How many months have 28 days?|All 12|1|2|None|Every month has at least 28 days.
+TRK|2|A farmer has 17 sheep and all but 9 die. How many are left?|9|8|17|0
+TRK|3|How many animals of each kind did Moses take on the Ark?|None|Two|Seven|One pair|It was Noah, not Moses.
+TRK|3|Which planet spins on its side?|Uranus|Neptune|Saturn|Mars
+TRK|3|Which planet has the longest day, measured by how long it takes to spin once?|Venus|Mercury|Mars|Jupiter|A day on Venus is longer than its year.
+TRK|3|Which object was demoted from planet to dwarf planet in 2006?|Pluto|Ceres|Eris|Neptune
+TRK|2|Does lightning ever strike the same place twice?|Yes, often|Never|Only in forests|Only on mountains|Tall buildings are struck many times a year.
+TRK|3|Which of these is NOT one of the five Great Lakes?|Lake Tahoe|Lake Erie|Lake Huron|Lake Ontario
+TRK|2|Which of these is NOT a state of matter?|Energy|Solid|Liquid|Plasma
+TRK|2|Which of these animals is NOT a mammal?|Penguin|Bat|Dolphin|Platypus
+TRK|3|Which of these is botanically a berry?|Banana|Strawberry|Raspberry|Blackberry|Strawberries and raspberries are not true berries.
+TRK|3|Which of these is NOT a true nut, but a legume?|Peanut|Hazelnut|Chestnut|Acorn
+TRK|3|Which sport has been played on the Moon?|Golf|Football|Baseball|Tennis|Alan Shepard hit golf balls on Apollo 14.
+TRK|2|Who is on the US $100 bill?|Benjamin Franklin|George Washington|Abraham Lincoln|Alexander Hamilton
+TRK|3|Which of these men was never US president?|Alexander Hamilton|Andrew Jackson|James Monroe|John Adams
+TRK|2|Which US state has the longest coastline?|Alaska|Florida|California|Hawaii
+TRK|2|Which is the smallest US state by area?|Rhode Island|Delaware|Connecticut|Hawaii
+TRK|3|Which country has more pyramids than Egypt?|Sudan|Mexico|Peru|Libya|Sudan has well over 200, built by the Kingdom of Kush.
+TRK|3|Which country has the most lakes?|Canada|Finland|Russia|United States
+TRK|3|Which country has the most islands?|Sweden|Indonesia|Philippines|Canada|Sweden counts about 267,000 islands.
+TRK|2|Which is the only country whose national flag is not a rectangle or square?|Nepal|Switzerland|Bhutan|Vatican City
+TRK|3|Which country's flag shows a dragon?|Bhutan|Japan|Vietnam|South Korea
+TRK|3|Which is the largest desert in the world?|Antarctica|Sahara|Arabian Desert|Gobi|A desert is a place with very little rain, and Antarctica gets almost none.
+TRK|2|Which is the driest continent?|Antarctica|Africa|Australia|Asia
+TRK|3|Which of these countries lies entirely in the Northern Hemisphere?|Ethiopia|Kenya|Uganda|Somalia|The equator crosses Kenya, Uganda and Somalia.
+TRK|3|Which of these countries is NOT crossed by the equator?|Tanzania|Kenya|Uganda|Gabon
+TRK|3|Who has more bones: a newborn baby or an adult?|The baby, about 300|The adult|The same number|It depends on height|Many of a baby's bones fuse together as they grow.
+TRK|2|Which of these is NOT an insect?|Spider|Ant|Beetle|Bee
+TRK|3|Which of these is NOT a marsupial?|Platypus|Koala|Wombat|Tasmanian devil
+TRK|2|Which of these is a fish?|Seahorse|Dolphin|Jellyfish|Starfish
+TRK|3|What is a group of owls called?|A parliament|A murder|A pride|A flock
+TRK|3|Which living animal has the strongest bite?|Saltwater crocodile|Great white shark|Hippopotamus|Lion
+TRK|3|Which animal has fingerprints almost like a human's?|Koala|Chimpanzee|Gorilla|Raccoon
+TRK|3|Which animal is the loudest on Earth?|Sperm whale|Blue whale|Elephant|Lion
+TRK|3|Which animal has survived being exposed to outer space?|Tardigrade|Cockroach|Scorpion|Ant
+TRK|3|What was the first message sent over the ARPANET in 1969?|"Lo"|"Hello"|"Test"|"ARPA"|The computer crashed after two letters of "login".
+TRK|2|What does the "S" in HTTPS stand for?|Secure|Safe|Server|Standard
+TRK|3|Who is often called the world's first computer programmer?|Ada Lovelace|Alan Turing|Grace Hopper|Charles Babbage
+TRK|3|When the Great Pyramid was built, woolly mammoths were...|Still alive|Extinct for 10,000 years|Extinct for 1,000 years|Not yet evolved|The last mammoths lived on Wrangel Island until about 4,000 years ago.
+TRK|3|Cleopatra lived closer in time to which event?|The Moon landing|The building of the Great Pyramid|They are equally far|Neither|The pyramid is about 2,500 years older than her; the Moon landing is about 2,000 years later.
+TRK|3|Oxford University is older than which empire?|The Aztec Empire|The Roman Empire|The Mongol Empire|The Ottoman Empire|Teaching began at Oxford around 1096; the Aztec Triple Alliance began in 1428.
+TRK|3|How long did the Hundred Years' War last?|116 years|100 years|99 years|87 years
+TRK|3|How long did the shortest war in history, between Britain and Zanzibar, last?|About 40 minutes|About 2 hours|One day|About 10 minutes
+TRK|3|Which country was the first to give women the national vote, in 1893?|New Zealand|United Kingdom|United States|Finland
+TRK|3|Who was the first person to reach the South Pole?|Roald Amundsen|Robert Falcon Scott|Ernest Shackleton|Edmund Hillary
+TRK|3|Who was the British monarch when the Titanic sank?|George V|Edward VII|Victoria|George VI
+TRK|3|Who first reached North America from Europe around the year 1000?|Leif Erikson|Christopher Columbus|John Cabot|Amerigo Vespucci
+TRK|3|Which letter does not appear in the name of any US state?|Q|Z|J|X
+TRK|3|The word "quarantine" comes from the Italian for how many days?|Forty|Ten|Thirty|Fourteen
+TRK|3|The word "salary" comes from the Latin word for what?|Salt|Silver|Service|Sun
+TRK|2|What is zero divided by five?|0|5|Undefined|1
+TRK|3|Which of these is NOT a prime number?|51|53|59|61|51 is 3 times 17.
+TRK|2|What is the only even prime number?|2|0|4|6
+TRK|3|How many zeros does one billion have, in the modern system?|9|6|12|10
+TRK|3|Which is bigger: 0.9 or 0.11?|0.9|0.11|They are equal|Cannot tell
+TRK|2|If you overtake the person in second place in a race, what place are you in?|Second|First|Third|Last
+TRK|3|What weighs more: a ton of bricks or a ton of gold?|They weigh the same|The gold|The bricks|Cannot tell
+TRK|3|You walk into a dark room with one match, a candle and a lamp. What do you light first?|The match|The candle|The lamp|The room
+TRK|3|Which is farther from the Sun on average: Earth or Venus?|Earth|Venus|They are the same|It changes each year
+TRK|3|How many sides does a stop sign have?|8|6|7|10
+TRK|3|Which one of these is NOT a primary colour of light?|Yellow|Red|Green|Blue
+TRK|3|Which colour is NOT one of the three subtractive primary colours (the ones in printing)?|Green|Cyan|Magenta|Yellow
+TRK|3|Which of these metals is a liquid at room temperature?|Mercury|Lead|Tin|Zinc
+TRK|3|Which of these is NOT a noble gas?|Nitrogen|Neon|Argon|Krypton
+TRK|3|What is the most abundant element in the universe?|Hydrogen|Oxygen|Carbon|Helium
+TRK|3|What is the most abundant element in the Earth's crust?|Oxygen|Iron|Silicon|Aluminium
+TRK|3|Which part of the human body has the most bones?|Hands and wrists|Feet|Skull|Spine|Each hand and wrist has 27 bones.
+TRK|3|Which human organ uses about 20% of the body's energy but is only 2% of its weight?|Brain|Heart|Liver|Lungs
+TRK|3|Which blood type is the universal donor for red cells?|O negative|AB positive|A positive|B negative
+TRK|3|Which of these is true about the Sun?|It is a medium-sized star|It is the largest star|It is a planet|It is a burning ball of coal|It burns by nuclear fusion, not by burning.
+TRK|2|Is a tomato a fruit or a vegetable, botanically?|A fruit|A vegetable|A root|A herb
+TRK|3|Which of these is NOT a citrus fruit?|Pomegranate|Lime|Grapefruit|Mandarin
+TRK|3|Which spice comes from a crocus flower and is the most expensive in the world by weight?|Saffron|Vanilla|Cardamom|Turmeric
+TRK|3|Which of these is a pseudocereal, not a true cereal grass?|Quinoa|Oats|Barley|Rye
+TRK|3|In which country did chocolate begin as a bitter drink?|Mexico|Switzerland|Belgium|France|The Maya and Aztecs drank it long before Europe.
+TRK|3|Which animal's milk is used to make real mozzarella di bufala?|Water buffalo|Cow|Goat|Sheep
+TRK|3|Bees make honey from what?|Nectar|Pollen|Sap|Water|Bees collect nectar and turn it into honey.
+TRK|3|Which of these is NOT a bean?|Coffee bean|Kidney bean|Soybean|Black bean|Coffee "beans" are the seeds of a fruit.
+TRK|3|Which drink is traditionally made by fermenting honey?|Mead|Cider|Sake|Perry
+TRK|3|Which of these countries has the largest population of Spanish speakers?|Mexico|Spain|Argentina|Colombia
+TRK|3|Which country has the most Portuguese speakers?|Brazil|Portugal|Angola|Mozambique
+TRK|3|What is the most widely spoken language in the world when native and second-language speakers are counted?|English|Mandarin Chinese|Spanish|Hindi
+TRK|3|Which country is bigger in area: Canada or the whole of Europe?|Europe|Canada|They are equal|Depends on the year
+TRK|3|Which is bigger: Russia or Pluto, by surface area?|Russia|Pluto|They are equal|Cannot compare|Russia is about 17 million km²; Pluto is about 16.7 million km².
+TRK|3|In which country are most of the Alps found?|Austria|Switzerland|France|Italy|About 28% of the Alps lie in Austria; Italy and France are close behind.
+HIS|3|Which battle in 1066 led to the Norman conquest of England?|Battle of Hastings|Battle of Agincourt|Battle of Bosworth|Battle of Crecy
+HIS|3|Who was the first Holy Roman Emperor crowned in 800?|Charlemagne|Otto I|Frederick Barbarossa|Constantine
+HIS|3|Which treaty of 1648 ended the Thirty Years' War?|Peace of Westphalia|Treaty of Utrecht|Treaty of Vienna|Treaty of Paris
+HIS|3|Which empire was ruled by Suleiman the Magnificent?|Ottoman Empire|Persian Empire|Mughal Empire|Byzantine Empire
+HIS|3|Who built the Taj Mahal in memory of his wife?|Shah Jahan|Akbar|Aurangzeb|Babur
+HIS|3|Which dynasty built most of the Great Wall that tourists visit today?|Ming|Qin|Han|Tang
+HIS|3|Which Chinese emperor is buried with the Terracotta Army?|Qin Shi Huang|Kublai Khan|Wu Zetian|Han Wudi
+HIS|3|Which explorer led the first voyage that sailed around the world, though he died on the way?|Ferdinand Magellan|Vasco da Gama|James Cook|Francis Drake|His crew, under Elcano, finished the trip in 1522.
+HIS|3|Which year did the Spanish Armada sail against England?|1588|1492|1666|1415
+HIS|2|In which year was the Great Fire of London?|1666|1605|1707|1588
+HIS|3|Which ship brought the Pilgrims to America in 1620?|Mayflower|Santa Maria|Beagle|Endeavour
+HIS|3|Which ship carried Charles Darwin on his famous voyage?|HMS Beagle|HMS Victory|Endeavour|Mayflower
+HIS|3|Who was the first European to see the Pacific Ocean from the Americas in 1513?|Vasco Núñez de Balboa|Hernán Cortés|Francisco Pizarro|Ferdinand Magellan
+HIS|3|Which conquistador defeated the Aztec Empire?|Hernán Cortés|Francisco Pizarro|Pedro de Alvarado|Juan Ponce de León
+HIS|3|Which conquistador defeated the Inca Empire?|Francisco Pizarro|Hernán Cortés|Vasco da Gama|Diego de Almagro
+HIS|3|What was the capital of the Aztec Empire?|Tenochtitlan|Cusco|Chichen Itza|Teotihuacan
+HIS|3|What was the capital of the Inca Empire?|Cusco|Lima|Machu Picchu|Quito
+HIS|3|Who was the first Emperor of France?|Napoleon Bonaparte|Louis XIV|Charlemagne|Louis XVI
+HIS|3|At which battle was Napoleon finally defeated in 1815?|Waterloo|Trafalgar|Austerlitz|Borodino
+HIS|3|At which 1805 naval battle did Nelson die?|Trafalgar|Waterloo|Jutland|Midway
+HIS|3|Which war was fought between the Union and the Confederacy?|American Civil War|War of 1812|Revolutionary War|Mexican-American War
+HIS|3|In which year did the American Civil War begin?|1861|1776|1812|1898
+HIS|3|Which US president was assassinated in 1963?|John F. Kennedy|Lyndon Johnson|Richard Nixon|Dwight Eisenhower
+HIS|3|Which event in 1929 began the Great Depression?|The Wall Street Crash|The Dust Bowl|The fall of the Berlin Wall|The Treaty of Versailles
+HIS|3|Who was the leader of the Soviet Union during most of World War II?|Joseph Stalin|Vladimir Lenin|Nikita Khrushchev|Leon Trotsky
+HIS|3|What was the code name of the 1944 Allied landings in Normandy?|Operation Overlord|Operation Barbarossa|Operation Market Garden|Operation Torch
+HIS|3|Which country was invaded in Operation Barbarossa in 1941?|Soviet Union|France|Poland|Britain
+HIS|3|Which city was the target of the first atomic bomb used in war?|Hiroshima|Nagasaki|Tokyo|Kyoto
+HIS|3|Which crisis in 1962 brought the US and USSR close to nuclear war?|Cuban Missile Crisis|Suez Crisis|Berlin Blockade|Bay of Pigs
+HIS|3|Which US program put people on the Moon between 1969 and 1972?|Apollo|Gemini|Mercury|Artemis
+HIS|3|How many people have walked on the Moon?|12|6|2|24|Twelve astronauts walked on the Moon across six landings.
+HIS|3|Who was the first woman in space?|Valentina Tereshkova|Sally Ride|Svetlana Savitskaya|Mae Jemison
+HIS|3|Which year did the Chernobyl nuclear accident happen?|1986|1979|1991|1975
+HIS|3|Which year did the Soviet Union launch the first space station, Salyut 1?|1971|1957|1969|1986
+HIS|3|Which year did the Rwandan genocide take place?|1994|1984|2004|1979
+HIS|3|Which year did the euro enter physical circulation as coins and notes?|2002|1992|1999|2008|The euro existed on paper in 1999, but notes and coins arrived in 2002.
+HIS|3|Which year did the September 11 attacks happen?|2001|1999|2003|2005
+HIS|3|Who was the first African American president of the United States?|Barack Obama|Colin Powell|Jesse Jackson|Martin Luther King Jr.
+HIS|3|Which empire was led by Cyrus the Great?|Persian Empire|Roman Empire|Assyrian Empire|Babylonian Empire
+HIS|3|Which ancient city was destroyed by the eruption of Mount Vesuvius in 79 AD?|Pompeii|Athens|Carthage|Troy
+HIS|3|Which ancient wonder was in Alexandria, Egypt?|The Lighthouse|The Hanging Gardens|The Colossus|The Temple of Artemis
+HIS|3|Which ancient Greek city-state was famous for its warriors?|Sparta|Athens|Corinth|Thebes
+HIS|3|Who is called the "Father of History"?|Herodotus|Thucydides|Plato|Homer
+HIS|3|Who wrote "The Art of War"?|Sun Tzu|Confucius|Lao Tzu|Mencius
+HIS|3|Which philosopher taught Plato?|Socrates|Aristotle|Pythagoras|Epicurus
+HIS|3|Which Roman emperor made Christianity legal in 313 AD?|Constantine|Nero|Augustus|Diocletian
+HIS|3|In which year did the Western Roman Empire fall?|476 AD|410 AD|1453 AD|27 BC
+HIS|3|Who led the revolt of enslaved gladiators against Rome?|Spartacus|Hannibal|Attila|Brutus
+HIS|3|Which general crossed the Rubicon in 49 BC?|Julius Caesar|Pompey|Mark Antony|Augustus
+HIS|3|Which year did Julius Caesar die?|44 BC|27 BC|100 BC|14 AD
+HIS|3|Who was the first Prime Minister of India?|Jawaharlal Nehru|Mahatma Gandhi|Sardar Patel|Indira Gandhi
+HIS|3|Who was the first Prime Minister of the United Kingdom?|Robert Walpole|William Pitt|Winston Churchill|Benjamin Disraeli
+HIS|3|Who was the first female Prime Minister of the United Kingdom?|Margaret Thatcher|Theresa May|Indira Gandhi|Golda Meir
+HIS|3|Who was the first female Prime Minister in the world, elected in 1960?|Sirimavo Bandaranaike|Indira Gandhi|Golda Meir|Margaret Thatcher
+HIS|3|Which Chinese leader founded the People's Republic of China in 1949?|Mao Zedong|Deng Xiaoping|Sun Yat-sen|Chiang Kai-shek
+HIS|3|Which Indian emperor converted to Buddhism after the Kalinga war?|Ashoka|Akbar|Chandragupta|Shah Jahan
+HIS|3|Which kingdom did Mansa Musa rule when he made his famous pilgrimage to Mecca?|Mali|Songhai|Ghana|Kanem|He made the trip in 1324 and gave away so much gold that prices in Cairo fell.
+HIS|3|Which African kingdom was known for the stone ruins of Great Zimbabwe?|Kingdom of Zimbabwe|Kingdom of Kush|Kingdom of Aksum|Kingdom of Benin
+HIS|3|Who led the Zulu kingdom to power in the early 1800s?|Shaka|Cetshwayo|Dingane|Moshoeshoe
+HIS|3|Who was the first president of independent Kenya?|Jomo Kenyatta|Daniel arap Moi|Mwai Kibaki|Tom Mboya
+HIS|3|Who was Tanzania's first president?|Julius Nyerere|Jomo Kenyatta|Kenneth Kaunda|Kwame Nkrumah
+HIS|3|Who was the first president of Egypt?|Mohamed Naguib|Gamal Abdel Nasser|Anwar Sadat|Hosni Mubarak
+HIS|3|Who led Egypt during the 1956 Suez Crisis?|Gamal Abdel Nasser|Anwar Sadat|Mohamed Naguib|Hosni Mubarak
+HIS|3|Which Congolese leader became the first prime minister of independent Congo in 1960?|Patrice Lumumba|Mobutu Sese Seko|Laurent Kabila|Joseph Kasa-Vubu
+HIS|3|Which year did Algeria gain independence from France?|1962|1954|1975|1945
+HIS|3|Which treaty of 1884-85 set rules for the European "Scramble for Africa"?|Berlin Conference|Treaty of Versailles|Treaty of Tordesillas|Congress of Vienna
+HIS|3|Which two countries signed the Treaty of Tordesillas in 1494?|Spain and Portugal|France and Spain|England and Spain|Portugal and the Netherlands
+HIS|3|Which year did the Mongols sack Baghdad?|1258|1066|1453|1517
+HIS|3|Which medieval plague killed up to half of Europe's people in the 1300s?|The Black Death|The Spanish flu|Smallpox|Cholera
+HIS|3|Who painted the ceiling of the Sistine Chapel?|Michelangelo|Raphael|Leonardo da Vinci|Botticelli
+HIS|3|What was the name of the first successful English colony in North America, founded in 1607?|Jamestown|Plymouth|Roanoke|Boston
+HIS|3|Which country sold Louisiana to the United States in 1803?|France|Spain|Britain|Mexico
+HIS|3|Which country sold Alaska to the United States in 1867?|Russia|Canada|Britain|Denmark
+HIS|3|Which war ended with the 1783 Treaty of Paris?|American Revolutionary War|Seven Years' War|War of 1812|Napoleonic Wars
+HIS|3|Which was the first country to launch a satellite into space?|Soviet Union|United States|China|Britain
+HIS|3|In which year did Apollo 11 land on the Moon?|1969|1965|1972|1961
+HIS|3|Which US president resigned in 1974?|Richard Nixon|Gerald Ford|Jimmy Carter|Lyndon Johnson
+HIS|3|Which year did the Vietnam War end with the fall of Saigon?|1975|1968|1973|1980
+HIS|3|Which year did the Korean War begin?|1950|1945|1953|1961
+HIS|3|Who was the last Tsar of Russia?|Nicholas II|Alexander III|Peter the Great|Ivan the Terrible
+HIS|3|Which year did the Russian Revolution take place?|1917|1905|1921|1914
+HIS|3|Who founded the Mongol-led Yuan dynasty in China?|Kublai Khan|Genghis Khan|Ogedei Khan|Timur
+HIS|3|Which medieval English king signed Magna Carta?|King John|Richard I|Henry II|Edward I
+HIS|3|Who was the English queen during the Spanish Armada?|Elizabeth I|Victoria|Mary I|Anne
+HIS|3|Which English king had six wives?|Henry VIII|Henry VII|Edward VI|Charles II
+HIS|3|Which Viking explorer is said to have founded a settlement in Greenland?|Erik the Red|Leif Erikson|Ragnar Lodbrok|Harald Hardrada
+HIS|3|What was the main language of the Roman Empire's eastern half?|Greek|Latin|Aramaic|Coptic
+HIS|3|Which city did Peter the Great found in 1703?|Saint Petersburg|Moscow|Kyiv|Novgorod
+HIS|3|Which treaty ended the First World War between the Allies and Turkey in 1923?|Treaty of Lausanne|Treaty of Sevres|Treaty of Versailles|Treaty of Trianon
+HIS|3|Who was the Egyptian pharaoh whose tomb was found nearly intact in 1922?|Tutankhamun|Ramses II|Akhenaten|Khufu
+HIS|3|Who found the tomb of Tutankhamun?|Howard Carter|Heinrich Schliemann|Arthur Evans|Flinders Petrie
+HIS|3|Who found the ruins of Troy in the 1870s?|Heinrich Schliemann|Howard Carter|Arthur Evans|Hiram Bingham
+HIS|3|Which explorer rediscovered Machu Picchu for the outside world in 1911?|Hiram Bingham|Howard Carter|Roald Amundsen|Francisco Pizarro
+HIS|3|Which year did Mount Everest first get climbed to the top?|1953|1924|1969|1911
+HIS|3|Who was the first person to fly solo non-stop across the Atlantic in 1927?|Charles Lindbergh|Amelia Earhart|Howard Hughes|Orville Wright
+HIS|3|Who was the first woman to fly solo across the Atlantic?|Amelia Earhart|Bessie Coleman|Jean Batten|Beryl Markham
+HIS|3|Who invented the practical telephone, patented in 1876?|Alexander Graham Bell|Thomas Edison|Nikola Tesla|Guglielmo Marconi
+HIS|3|Who invented the light bulb in a form that was practical to sell?|Thomas Edison|Nikola Tesla|Alexander Bell|Michael Faraday
+HIS|3|Who is credited with the first radio transmission across the Atlantic in 1901?|Guglielmo Marconi|Nikola Tesla|Thomas Edison|Heinrich Hertz
+HIS|3|Who proposed that the Sun, not the Earth, is the centre of our system, in 1543?|Nicolaus Copernicus|Galileo Galilei|Johannes Kepler|Ptolemy
+HIS|3|Which astronomer was put under house arrest for supporting heliocentrism?|Galileo Galilei|Copernicus|Kepler|Tycho Brahe
+HIS|3|Who discovered the laws of planetary motion?|Johannes Kepler|Isaac Newton|Galileo Galilei|Tycho Brahe
+MOV|1|Which animated film features a lion named Simba?|The Lion King|Bambi|Aladdin|Tarzan
+MOV|1|Which toy cowboy is the hero of Toy Story?|Woody|Buzz|Rex|Slinky
+MOV|2|Who directed Jaws?|Steven Spielberg|George Lucas|Ridley Scott|James Cameron
+MOV|2|Which film features the line "I'll be back"?|The Terminator|Die Hard|Predator|RoboCop
+MOV|2|Who directed Titanic (1997)?|James Cameron|Steven Spielberg|Ridley Scott|Peter Jackson
+MOV|2|Who directed The Lord of the Rings film trilogy?|Peter Jackson|Steven Spielberg|Ridley Scott|George Lucas
+MOV|2|What is the name of the clownfish father in Finding Nemo?|Marlin|Gill|Bruce|Dory
+MOV|2|Which Disney film features the song "Let It Go"?|Frozen|Moana|Tangled|Encanto
+MOV|2|Which Bollywood actor is nicknamed "King Khan"?|Shah Rukh Khan|Salman Khan|Aamir Khan|Saif Ali Khan
+MOV|2|Which TV series is set in the fictional land of Westeros?|Game of Thrones|The Witcher|Vikings|Merlin
+MOV|2|Which 1979 film had the tagline "In space no one can hear you scream"?|Alien|Star Wars|Moonraker|Outland
+MOV|2|Which TV show features the chemistry teacher Walter White?|Breaking Bad|The Wire|Dexter|Ozark
+MOV|3|Which film was the first non-English-language movie to win the Oscar for Best Picture?|Parasite|Roma|Amelie|Life Is Beautiful|It won in 2020, after also winning the Palme d'Or at Cannes.
+MOV|3|Who directed the film Parasite?|Bong Joon-ho|Park Chan-wook|Kim Ki-duk|Hirokazu Kore-eda
+MOV|3|Which 1941 film directed by and starring Orson Welles is often ranked among the greatest ever made?|Citizen Kane|Casablanca|Vertigo|The Third Man
+MOV|3|Who directed Seven Samurai?|Akira Kurosawa|Yasujiro Ozu|Kenji Mizoguchi|Hayao Miyazaki
+MOV|3|Which studio made Spirited Away?|Studio Ghibli|Toei Animation|Pixar|Madhouse
+MOV|3|Who directed 2001: A Space Odyssey?|Stanley Kubrick|Ridley Scott|Andrei Tarkovsky|Steven Spielberg
+MOV|3|Who played the Joker in The Dark Knight (2008)?|Heath Ledger|Joaquin Phoenix|Jared Leto|Jack Nicholson
+MOV|3|Which actor has won the most acting Oscars, with four?|Katharine Hepburn|Meryl Streep|Jack Nicholson|Daniel Day-Lewis|Hepburn won four Best Actress awards. Streep has won three.
+MOV|3|Which film was the first full-length computer-animated feature?|Toy Story|A Bug's Life|Shrek|Antz
+MOV|3|Which film won the very first Academy Award for Best Picture?|Wings|Sunrise|Metropolis|The Jazz Singer
+MOV|3|Who composed the music for Star Wars?|John Williams|Hans Zimmer|Ennio Morricone|Howard Shore
+MOV|3|Who composed the music for The Good, the Bad and the Ugly?|Ennio Morricone|John Williams|Bernard Herrmann|Nino Rota
+MOV|3|Which Hitchcock film has a famous shower scene?|Psycho|Vertigo|Rear Window|The Birds
+MOV|3|Which Hitchcock film stars James Stewart and Kim Novak and is set in San Francisco?|Vertigo|Rope|Notorious|North by Northwest
+MOV|3|Which film character is Hannibal Lecter from?|The Silence of the Lambs|Se7en|Misery|Cape Fear
+MOV|3|Which 1999 film features a choice between a red pill and a blue pill?|The Matrix|Fight Club|Inception|Dark City
+MOV|3|Which film started the Marvel Cinematic Universe in 2008?|Iron Man|The Incredible Hulk|Thor|Captain America
+MOV|3|Which Indian film won the Oscar for Best Original Song in 2023?|RRR|Lagaan|Slumdog Millionaire|Jai Ho
+MOV|3|What is the Nigerian film industry commonly called?|Nollywood|Collywood|Sandalwood|Riverwood
+MOV|3|Which of these films did NOT win 11 Oscars?|Gladiator|Ben-Hur|Titanic|The Lord of the Rings: The Return of the King|Three films tied at eleven. Gladiator won five.
+MOV|3|Who directed Inception?|Christopher Nolan|Denis Villeneuve|David Fincher|Ridley Scott
+MOV|3|Who directed The Godfather?|Francis Ford Coppola|Martin Scorsese|Brian De Palma|Sidney Lumet
+MOV|3|Who directed Pulp Fiction?|Quentin Tarantino|Martin Scorsese|David Lynch|Guy Ritchie
+MOV|3|Who played Tony Soprano?|James Gandolfini|Robert De Niro|Al Pacino|Steve Buscemi
+MOV|3|Which TV show is set in the town of Hawkins, Indiana?|Stranger Things|Twin Peaks|The OA|Riverdale
+MOV|3|Which TV drama follows the Roy family and its media empire?|Succession|Billions|Yellowstone|Ozark
+MOV|3|Which British sci-fi show features a time machine called the TARDIS?|Doctor Who|Red Dwarf|Blake's 7|Torchwood
+MOV|3|Which TV sitcom is set at the Dunder Mifflin paper company?|The Office|Parks and Recreation|Friends|Scrubs
+MOV|2|Which animated TV family lives in Springfield?|The Simpsons|The Griffins|The Flintstones|The Smiths
+MOV|2|Who played Forrest Gump?|Tom Hanks|Tom Cruise|Kevin Costner|Bill Murray
+MOV|2|Who played Rocky Balboa?|Sylvester Stallone|Arnold Schwarzenegger|Bruce Willis|Jean-Claude Van Damme
+MOV|1|Which wizard school does Harry Potter attend?|Hogwarts|Durmstrang|Beauxbatons|Ilvermorny
+MUS|1|Which band sang "Bohemian Rhapsody"?|Queen|The Beatles|Led Zeppelin|The Who
+MUS|2|Who is known as the "King of Pop"?|Michael Jackson|Elvis Presley|Prince|Justin Bieber
+MUS|2|Which band included John Lennon and Paul McCartney?|The Beatles|The Rolling Stones|The Kinks|The Who
+MUS|2|Who sang "Rolling in the Deep"?|Adele|Amy Winehouse|Duffy|Dido
+MUS|2|Who is known as the "Queen of Soul"?|Aretha Franklin|Whitney Houston|Diana Ross|Tina Turner
+MUS|2|Which city is seen as the birthplace of jazz?|New Orleans|Chicago|New York|Memphis
+MUS|2|Which of these is NOT a brass instrument?|Clarinet|Trumpet|Trombone|Tuba|The clarinet is a woodwind.
+MUS|2|Which instrument is NOT in the string family?|Flute|Violin|Cello|Harp
+MUS|2|Which Swedish group sang "Dancing Queen"?|ABBA|Roxette|Europe|The Cardigans
+MUS|2|Which singer is nicknamed "The King of Rock and Roll"?|Elvis Presley|Chuck Berry|Little Richard|Buddy Holly
+MUS|3|Which composer wrote The Four Seasons?|Antonio Vivaldi|Johann Sebastian Bach|George Frideric Handel|Claudio Monteverdi
+MUS|3|Which composer wrote the opera The Magic Flute?|Wolfgang Amadeus Mozart|Giuseppe Verdi|Richard Wagner|Joseph Haydn
+MUS|3|Which composer wrote his Ninth Symphony after he had gone almost completely deaf?|Ludwig van Beethoven|Johannes Brahms|Franz Schubert|Gustav Mahler
+MUS|3|Who composed the ballet Swan Lake?|Pyotr Tchaikovsky|Igor Stravinsky|Sergei Prokofiev|Dmitri Shostakovich
+MUS|3|Who composed The Rite of Spring?|Igor Stravinsky|Pyotr Tchaikovsky|Claude Debussy|Maurice Ravel
+MUS|3|Who composed the Brandenburg Concertos?|Johann Sebastian Bach|George Frideric Handel|Antonio Vivaldi|Joseph Haydn
+MUS|3|Who composed the piece Boléro?|Maurice Ravel|Claude Debussy|Erik Satie|Camille Saint-Saens
+MUS|3|Who composed the opera La Traviata?|Giuseppe Verdi|Giacomo Puccini|Gioachino Rossini|Gaetano Donizetti
+MUS|3|Which opera contains the aria "Nessun dorma"?|Turandot|La Boheme|Tosca|Aida
+MUS|3|Who composed the suite The Planets?|Gustav Holst|Edward Elgar|Ralph Vaughan Williams|Benjamin Britten
+MUS|3|Who composed the waltz The Blue Danube?|Johann Strauss II|Franz Lehar|Joseph Haydn|Franz Schubert
+MUS|3|From which country did the composer Frederic Chopin come?|Poland|France|Germany|Hungary
+MUS|3|How many keys does a standard modern piano have?|88|76|92|100
+MUS|3|How many players are in a string quartet?|4|3|5|6
+MUS|3|What does the musical term "forte" mean?|Loud|Soft|Fast|Slow
+MUS|3|What does the musical term "allegro" mean?|Fast and lively|Slow and heavy|Very quiet|Gradually louder
+MUS|3|Which country is flamenco music and dance from?|Spain|Portugal|Mexico|Italy
+MUS|3|Which Jamaican singer made reggae famous worldwide with "No Woman, No Cry"?|Bob Marley|Peter Tosh|Jimmy Cliff|Burning Spear
+MUS|3|Which Nigerian musician created Afrobeat?|Fela Kuti|King Sunny Ade|Sunny Ade|Burna Boy
+MUS|3|Which Ethiopian musician is known as the father of Ethio-jazz?|Mulatu Astatke|Tilahun Gessesse|Mahmoud Ahmed|Alemayehu Eshete
+MUS|3|What is the Ethiopian single-string bowed instrument called?|Masenqo|Krar|Begena|Washint
+MUS|3|Which South African singer was nicknamed "Mama Africa"?|Miriam Makeba|Brenda Fassie|Yvonne Chaka Chaka|Letta Mbulu
+MUS|3|Which band released the album The Dark Side of the Moon?|Pink Floyd|Led Zeppelin|Genesis|Yes
+MUS|3|Which artist released the album Thriller?|Michael Jackson|Prince|Madonna|Stevie Wonder
+MUS|3|Which Beatles album cover shows the band crossing a street?|Abbey Road|Revolver|Help!|Let It Be
+MUS|3|Which Beatle played the drums?|Ringo Starr|George Harrison|Paul McCartney|John Lennon
+MUS|3|Which singer's real name is Stefani Germanotta?|Lady Gaga|Katy Perry|Pink|Taylor Swift
+MUS|3|Which singer's real name is Robyn Fenty?|Rihanna|Beyonce|Alicia Keys|Sia
+MUS|3|Which rapper's real name is Marshall Mathers?|Eminem|Jay-Z|Snoop Dogg|Kendrick Lamar
+MUS|3|Which singer's real name is Abel Tesfaye?|The Weeknd|Drake|Frank Ocean|Bruno Mars
+MUS|3|Who was the lead singer of Nirvana?|Kurt Cobain|Eddie Vedder|Chris Cornell|Layne Staley
+MUS|3|Which band's frontman is Bono?|U2|Coldplay|R.E.M.|Simple Minds
+MUS|3|Which band has Mick Jagger as lead singer?|The Rolling Stones|The Who|The Kinks|Led Zeppelin
+MUS|3|Which musical features the song "Memory"?|Cats|Les Miserables|Evita|Chicago
+MUS|3|Which country does K-pop come from?|South Korea|Japan|China|Thailand
+LIT|1|Who wrote Romeo and Juliet?|William Shakespeare|Charles Dickens|Jane Austen|Mark Twain
+LIT|2|Who wrote the novel 1984?|George Orwell|Aldous Huxley|Ray Bradbury|H. G. Wells
+LIT|2|Which novel begins with the words "Call me Ishmael"?|Moby-Dick|Treasure Island|Robinson Crusoe|The Old Man and the Sea
+LIT|2|What is a word with the opposite meaning called?|Antonym|Synonym|Homonym|Acronym
+LIT|2|What is a word that sounds the same as another but is spelled differently and means something else?|Homophone|Antonym|Synonym|Palindrome
+LIT|2|Which of these is the correct spelling?|Necessary|Neccessary|Necesary|Neccesary
+LIT|2|Who created the detective Sherlock Holmes?|Arthur Conan Doyle|Agatha Christie|Edgar Allan Poe|Dorothy Sayers
+LIT|2|Who created the detective Hercule Poirot?|Agatha Christie|Arthur Conan Doyle|Ruth Rendell|P. D. James
+LIT|3|Which of these is NOT a play by Shakespeare?|The Duchess of Malfi|Macbeth|Othello|King Lear|The Duchess of Malfi was written by John Webster.
+LIT|3|Which of these novels was NOT written by Jane Austen?|Jane Eyre|Emma|Persuasion|Sense and Sensibility|Jane Eyre was written by Charlotte Bronte.
+LIT|3|Who wrote Pride and Prejudice?|Jane Austen|Charlotte Bronte|George Eliot|Emily Bronte
+LIT|3|Who wrote War and Peace?|Leo Tolstoy|Fyodor Dostoevsky|Anton Chekhov|Ivan Turgenev
+LIT|3|Who wrote Crime and Punishment?|Fyodor Dostoevsky|Leo Tolstoy|Nikolai Gogol|Maxim Gorky
+LIT|3|Who wrote One Hundred Years of Solitude?|Gabriel Garcia Marquez|Jorge Luis Borges|Mario Vargas Llosa|Isabel Allende
+LIT|3|Who wrote Things Fall Apart?|Chinua Achebe|Wole Soyinka|Ngugi wa Thiong'o|Ben Okri
+LIT|3|Who wrote Half of a Yellow Sun?|Chimamanda Ngozi Adichie|Buchi Emecheta|Ama Ata Aidoo|Nadine Gordimer
+LIT|3|Which Kenyan writer wrote A Grain of Wheat?|Ngugi wa Thiong'o|Chinua Achebe|Binyavanga Wainaina|Meja Mwangi
+LIT|3|Which Nigerian wrote the play Death and the King's Horseman?|Wole Soyinka|Chinua Achebe|Ken Saro-Wiwa|Ben Okri
+LIT|3|Who wrote the Amharic novel Fiker Eske Mekabir?|Haddis Alemayehu|Bealu Girma|Dagnachew Worku|Sibhat Gebre-Egziabher
+LIT|3|Who wrote Don Quixote?|Miguel de Cervantes|Lope de Vega|Federico Garcia Lorca|Jorge Luis Borges
+LIT|3|Who wrote The Divine Comedy?|Dante Alighieri|Petrarch|Giovanni Boccaccio|Virgil
+LIT|3|Who wrote Les Miserables?|Victor Hugo|Alexandre Dumas|Gustave Flaubert|Emile Zola
+LIT|3|Who wrote The Great Gatsby?|F. Scott Fitzgerald|Ernest Hemingway|John Steinbeck|William Faulkner
+LIT|3|Who wrote To Kill a Mockingbird?|Harper Lee|Truman Capote|Toni Morrison|Carson McCullers
+LIT|3|Who wrote Frankenstein?|Mary Shelley|Bram Stoker|Emily Bronte|Ann Radcliffe
+LIT|3|Who wrote Dracula?|Bram Stoker|Mary Shelley|Oscar Wilde|Robert Louis Stevenson
+LIT|3|Who wrote The Hobbit?|J. R. R. Tolkien|C. S. Lewis|Roald Dahl|Philip Pullman
+LIT|3|Who wrote The Alchemist?|Paulo Coelho|Gabriel Garcia Marquez|Isabel Allende|Carlos Ruiz Zafon
+LIT|3|Who wrote The Little Prince?|Antoine de Saint-Exupery|Jules Verne|Albert Camus|Victor Hugo
+LIT|3|Who wrote Gulliver's Travels?|Jonathan Swift|Daniel Defoe|Henry Fielding|Samuel Richardson
+LIT|3|Who wrote Robinson Crusoe?|Daniel Defoe|Jonathan Swift|Charles Dickens|Robert Louis Stevenson
+LIT|3|Who wrote the poem The Raven?|Edgar Allan Poe|Walt Whitman|Robert Frost|Emily Dickinson
+LIT|3|Who wrote The Metamorphosis?|Franz Kafka|Thomas Mann|Hermann Hesse|Rainer Maria Rilke
+LIT|3|Who wrote The Stranger?|Albert Camus|Jean-Paul Sartre|Marcel Proust|Andre Gide
+LIT|3|Who wrote Brave New World?|Aldous Huxley|George Orwell|H. G. Wells|Anthony Burgess
+LIT|3|Who wrote Lord of the Flies?|William Golding|George Orwell|Graham Greene|Evelyn Waugh
+LIT|3|Who wrote Paradise Lost?|John Milton|John Donne|Geoffrey Chaucer|Alexander Pope
+LIT|3|Who wrote Oliver Twist?|Charles Dickens|Thomas Hardy|William Thackeray|George Eliot
+LIT|3|Who wrote the play Waiting for Godot?|Samuel Beckett|Harold Pinter|Eugene Ionesco|Bertolt Brecht
+LIT|3|Who wrote Ulysses?|James Joyce|Samuel Beckett|W. B. Yeats|Virginia Woolf
+LIT|3|In Animal Farm, which kind of animal is Napoleon?|A pig|A horse|A dog|A donkey
+LIT|3|In Hamlet, which country is Hamlet the prince of?|Denmark|Norway|Sweden|Scotland
+LIT|3|Which book series features the heroine Katniss Everdeen?|The Hunger Games|Divergent|The Maze Runner|Twilight
+LIT|3|Which language gave English the word "alcohol"?|Arabic|Latin|Greek|Persian
+LIT|3|Which language gave English the word "kindergarten"?|German|Dutch|French|Swedish
+LIT|3|What do you call a word made from the first letters of a phrase and read as a word, such as NASA?|An acronym|An antonym|A homophone|A palindrome
+FOD|1|Which country is famous for sushi?|Japan|China|Thailand|Korea
+FOD|1|Which fruit is dried to make raisins?|Grapes|Plums|Figs|Dates
+FOD|2|What is the main ingredient of guacamole?|Avocado|Tomato|Lime|Pea
+FOD|2|Which spice is the most expensive by weight?|Saffron|Vanilla|Cardamom|Cinnamon
+FOD|2|What is hummus mainly made from?|Chickpeas|Lentils|Black beans|Peanuts
+FOD|2|What is tofu made from?|Soybeans|Rice|Chickpeas|Almonds
+FOD|2|Which of these is NOT made from milk?|Tofu|Butter|Yogurt|Cheese
+FOD|2|Which fruit gives us prunes?|Plums|Grapes|Figs|Cherries
+FOD|2|Which nut is the main ingredient of marzipan?|Almond|Cashew|Walnut|Hazelnut
+FOD|3|Which spice comes from the stigma of a crocus flower?|Saffron|Turmeric|Paprika|Cumin
+FOD|3|Which cheese is traditionally used in a Greek salad?|Feta|Halloumi|Gouda|Brie
+FOD|3|Which cheese is traditionally used on a classic Margherita pizza?|Mozzarella|Cheddar|Gorgonzola|Provolone
+FOD|3|Which Italian cheese is nicknamed the "king of cheeses"?|Parmigiano-Reggiano|Pecorino|Ricotta|Gorgonzola
+FOD|3|Which grain is used to make Ethiopian injera?|Teff|Maize|Sorghum|Barley|Sorghum and other grains are sometimes used, but teff is the classic one.
+FOD|3|Which spice blend gives many Ethiopian stews their red heat?|Berbere|Garam masala|Ras el hanout|Za'atar
+FOD|3|What is niter kibbeh?|Spiced clarified butter|Fermented bread|Dried beef|Honey wine
+FOD|3|What is the main ingredient of the Ethiopian drink tej?|Honey|Barley|Grapes|Sugar cane
+FOD|3|Which plant is used to make tequila?|Agave|Sugar cane|Cactus|Aloe
+FOD|3|Which drink is made from fermented honey?|Mead|Cider|Sake|Perry
+FOD|3|Which grain is sake made from?|Rice|Barley|Wheat|Corn
+FOD|3|What does "al dente" mean?|Firm to the bite|Very soft|Fried|Served cold
+FOD|3|Which chemical makes chili peppers hot?|Capsaicin|Piperine|Menthol|Allicin
+FOD|3|Which of these is botanically a fruit?|Tomato|Carrot|Onion|Spinach
+FOD|3|Which country does paella come from?|Spain|Mexico|Italy|Portugal
+FOD|3|Which country does goulash come from?|Hungary|Poland|Austria|Romania
+FOD|3|Which country does pad thai come from?|Thailand|Vietnam|Cambodia|Laos
+FOD|3|Which country does poutine come from?|Canada|France|Belgium|United States
+FOD|3|Which country does kimchi come from?|Korea|Japan|China|Vietnam
+FOD|3|What is sauerkraut made from?|Fermented cabbage|Pickled cucumber|Fermented turnip|Pickled beetroot
+FOD|3|Which tree gives us cocoa beans?|Cacao|Coffee|Baobab|Cashew
+FOD|3|What makes bread dough rise?|Yeast|Salt|Sugar|Flour
+FOD|3|Which grain is couscous made from?|Wheat|Rice|Maize|Barley
+FOD|3|Which country produces the most coffee in the world?|Brazil|Colombia|Ethiopia|Vietnam
+FOD|3|Which country produces the most cocoa in the world?|Ivory Coast|Ghana|Brazil|Indonesia
+FOD|3|Which country produces the most olive oil in the world?|Spain|Italy|Greece|Turkey
+FOD|3|Which country produces the most tea in the world?|China|India|Kenya|Sri Lanka
+FOD|3|Which vitamin do citrus fruits mainly provide?|Vitamin C|Vitamin A|Vitamin D|Vitamin K
+SCI|2|Which planet in our solar system is the hottest?|Venus|Mercury|Mars|Jupiter|Venus has a thick CO2 atmosphere that traps heat. It is hotter than Mercury, which is closer to the Sun.
+SCI|3|When is Earth closest to the Sun?|Early January|Late June|Late March|Late September|Seasons come from Earth's tilt, not its distance.
+SCI|3|What causes the seasons on Earth?|The tilt of Earth's axis|Earth's distance from the Sun|The Moon's pull|Solar flares
+SCI|3|What colour is the sky seen from the surface of the Moon during the day?|Black|Blue|Grey|Pale yellow|The Moon has no air to scatter light.
+SCI|3|In a vacuum, which falls faster: a hammer or a feather?|They fall at the same rate|The hammer|The feather|It depends on the height
+SCI|3|Which planet has a day (one spin) longer than its year?|Venus|Mercury|Mars|Neptune|Venus spins once in about 243 Earth days and orbits in about 225.
+SCI|3|Which planet has the shortest day?|Jupiter|Mercury|Earth|Mars
+SCI|3|What is the largest moon in the solar system?|Ganymede|Titan|Callisto|The Moon
+SCI|3|Which moon of Saturn has a thick atmosphere?|Titan|Europa|Io|Enceladus
+SCI|3|About how long does sunlight take to reach Earth?|About 8 minutes|About 8 seconds|About 8 hours|About 1 second
+SCI|3|A light-year is a unit of what?|Distance|Time|Speed|Brightness
+SCI|3|Which is the nearest star to the Sun?|Proxima Centauri|Sirius|Alpha Centauri A|Betelgeuse
+SCI|3|What is the most common element in the universe?|Hydrogen|Helium|Oxygen|Carbon
+SCI|3|What is the most common element in Earth's crust by mass?|Oxygen|Iron|Silicon|Aluminium
+SCI|3|What is the most abundant gas in Earth's atmosphere?|Nitrogen|Oxygen|Carbon dioxide|Argon
+SCI|3|Which metal is liquid at normal room temperature?|Mercury|Gallium|Lead|Tin|Gallium melts at about 30 C, so it is solid in a cool room.
+SCI|3|Which is the chemical symbol for potassium?|K|P|Po|Pt
+SCI|3|Which is the chemical symbol for lead?|Pb|Le|Ld|Pl
+SCI|3|Which is the chemical symbol for tungsten?|W|T|Tu|Tn
+SCI|3|Which is the chemical symbol for sodium?|Na|S|So|Sd
+SCI|3|What is the pH of pure water at room temperature?|7|1|10|14
+SCI|3|What type of bond shares electrons between atoms?|Covalent|Ionic|Metallic|Hydrogen
+SCI|3|Which gas do plants take in for photosynthesis?|Carbon dioxide|Oxygen|Nitrogen|Methane
+SCI|3|Which organ makes insulin?|Pancreas|Liver|Kidney|Spleen
+SCI|3|How many bones does an adult human have?|206|212|198|300
+SCI|3|What is the smallest bone in the human body?|Stapes|Femur|Hyoid|Patella
+SCI|3|Which vitamin does the skin make in sunlight?|Vitamin D|Vitamin C|Vitamin A|Vitamin B12
+SCI|3|Which part of the eye controls how much light enters?|The iris|The cornea|The retina|The lens
+SCI|3|What is the study of fungi called?|Mycology|Virology|Botany|Entomology
+SCI|3|Which process do cells use to make two identical body cells?|Mitosis|Meiosis|Osmosis|Fusion
+SCI|3|Marie Curie won Nobel Prizes in which two fields?|Physics and Chemistry|Physics and Medicine|Chemistry and Peace|Medicine and Chemistry
+SCI|3|What is the SI unit of force?|Newton|Joule|Pascal|Watt
+SCI|3|What is the SI unit of electrical resistance?|Ohm|Volt|Ampere|Henry
+SCI|3|What is the SI unit of frequency?|Hertz|Watt|Tesla|Coulomb
+SCI|3|What does the Richter scale measure?|Earthquake size|Wind speed|Rainfall|Volcano height
+SCI|3|Which gases are mostly blamed for the ozone hole?|CFCs|Methane|Carbon monoxide|Helium
+SCI|3|Which scientist developed the theory of general relativity?|Albert Einstein|Isaac Newton|Niels Bohr|Max Planck
+SCI|3|Which law says every action has an equal and opposite reaction?|Newton's third law|Newton's first law|Ohm's law|Boyle's law
+WLD|2|What is the largest desert in the world, counting polar ones?|Antarctica|Sahara|Gobi|Arabian|A desert is a place with very little rain, so icy Antarctica counts.
+WLD|2|Which is the smallest country in the world by area?|Vatican City|Monaco|San Marino|Liechtenstein
+WLD|2|Which is the largest island in the world?|Greenland|Australia|Borneo|Madagascar|Australia is counted as a continent.
+WLD|3|Which country has the most time zones, counting its overseas territories?|France|Russia|United States|United Kingdom
+WLD|3|Which country has the longest coastline?|Canada|Russia|Australia|Indonesia
+WLD|3|Which is the largest freshwater lake by surface area?|Lake Superior|Lake Victoria|Lake Baikal|Lake Michigan
+WLD|3|Which is the tallest mountain when measured from its base on the ocean floor?|Mauna Kea|Mount Everest|K2|Denali
+WLD|3|What is the highest mountain in South America?|Aconcagua|Chimborazo|Huascaran|Fitz Roy
+WLD|3|What is the highest mountain in North America?|Denali|Mount Logan|Mount Whitney|Pico de Orizaba
+WLD|3|Which strait separates Spain from Morocco?|Strait of Gibraltar|Bosphorus|Strait of Hormuz|Bab-el-Mandeb
+WLD|3|Which strait separates Asia from North America?|Bering Strait|Malacca Strait|Davis Strait|Drake Passage
+WLD|3|Which canal links the Mediterranean Sea with the Red Sea?|Suez Canal|Panama Canal|Kiel Canal|Corinth Canal
+WLD|3|Which is the deepest ocean trench?|Mariana Trench|Puerto Rico Trench|Java Trench|Tonga Trench
+WLD|3|Which is the smallest ocean?|Arctic Ocean|Indian Ocean|Southern Ocean|Atlantic Ocean
+WLD|3|Which desert is the driest non-polar place on Earth?|Atacama|Sahara|Namib|Mojave
+WLD|3|Which river flows through Baghdad?|Tigris|Euphrates|Jordan|Nile
+WLD|3|Which river is the longest in Europe?|Volga|Danube|Rhine|Dnieper
+WLD|3|Which is the only country that is also a continent?|Australia|Greenland|Antarctica|Iceland
+WLD|3|Which US state is the largest by area?|Alaska|Texas|California|Montana
+WLD|3|Which city lies on two continents?|Istanbul|Cairo|Moscow|Suez
+WLD|3|Which country is Timbuktu in?|Mali|Niger|Chad|Mauritania
+WLD|3|Which is the tallest waterfall in the world?|Angel Falls|Victoria Falls|Niagara Falls|Iguazu Falls
+WLD|3|In which country is Petra?|Jordan|Egypt|Syria|Saudi Arabia
+WLD|3|In which country is Angkor Wat?|Cambodia|Thailand|Vietnam|Laos
+WLD|3|In which country is Chichen Itza?|Mexico|Peru|Guatemala|Belize
+WLD|3|In which country is Mount Fuji?|Japan|South Korea|China|Taiwan
+WLD|3|Which line is at 0 degrees longitude?|The Prime Meridian|The Equator|The Tropic of Cancer|The Date Line
+WLD|3|Which place on land is the lowest on Earth's surface?|The Dead Sea shore|Death Valley|Lake Assal|The Caspian shore
+WLD|3|Which country has the most natural lakes?|Canada|Russia|Finland|United States
+WLD|3|Which South American country has two capitals in practice, La Paz and Sucre?|Bolivia|Peru|Ecuador|Paraguay
+WLD|3|Which is the largest country in South America?|Brazil|Argentina|Peru|Colombia
+WLD|3|Which is the largest country entirely in Europe?|Ukraine|France|Germany|Spain|Russia is partly in Asia.
+NAT|2|What is the largest mammal on Earth?|Blue whale|African elephant|Sperm whale|Giraffe
+NAT|2|Which is the fastest bird in a dive?|Peregrine falcon|Golden eagle|Swift|Osprey
+NAT|2|Which is the only mammal that can truly fly?|Bat|Flying squirrel|Sugar glider|Colugo
+NAT|2|Which is the tallest animal?|Giraffe|African elephant|Ostrich|Giraffe weevil
+NAT|3|Which of these is NOT a mammal?|Shark|Dolphin|Bat|Whale
+NAT|3|Which of these is NOT a reptile?|Frog|Snake|Lizard|Turtle|Frogs are amphibians.
+NAT|3|Which of these is NOT a bird?|Bat|Penguin|Ostrich|Kiwi
+NAT|3|Which of these is NOT one of Africa's "Big Five"?|Giraffe|Lion|Leopard|Cape buffalo
+NAT|3|Which animal has the longest pregnancy?|African elephant|Blue whale|Giraffe|Rhinoceros
+NAT|3|Which animal kills the most humans each year?|Mosquito|Snake|Shark|Lion
+NAT|3|Which animal is the largest living reptile?|Saltwater crocodile|Komodo dragon|Nile crocodile|Green anaconda
+NAT|3|Which is the longest-lived vertebrate known?|Greenland shark|Galapagos tortoise|Bowhead whale|Koi
+NAT|3|Which mammals lay eggs?|Platypus and echidna|Kangaroo and koala|Bat and mole|Otter and beaver
+NAT|3|Is a koala a bear?|No, it is a marsupial|Yes, it is a small bear|No, it is a rodent|Yes, it is a relative of the panda
+NAT|3|Do camels store water in their humps?|No, humps store fat|Yes, up to 100 litres|Yes, but only in young camels|No, humps are empty bags
+NAT|3|What is a group of crows called?|A murder|A parliament|A pride|A gaggle
+NAT|3|What is a group of flamingos called?|A flamboyance|A herd|A colony|A clutch
+NAT|3|Which animal has fingerprints very like a human's?|Koala|Chimpanzee|Gorilla|Raccoon
+NAT|3|Which is the largest single flower in the world?|Rafflesia arnoldii|Sunflower|Titan arum|Lotus
+NAT|3|Which tree is the tallest in the world?|Coast redwood|Giant sequoia|Eucalyptus|Douglas fir
+NAT|3|Which tree produces acorns?|Oak|Beech|Maple|Pine
+NAT|3|Which is the largest coral reef system?|Great Barrier Reef|Belize Barrier Reef|Red Sea Reef|Coral Triangle
+NAT|3|Which is the world's fastest-growing plant, growing up to a metre a day?|Bamboo|Kudzu|Sunflower|Giant kelp
+NAT|3|Is a peanut a true nut?|No, it is a legume|Yes|No, it is a berry|No, it is a seed of a grass
+SPO|1|How many players are on the field for one soccer team?|11|9|10|12
+SPO|1|Which sport is played at Wimbledon?|Tennis|Cricket|Golf|Badminton
+SPO|2|In which sport do you score a "try"?|Rugby|Football|Hockey|Basketball
+SPO|2|In which sport is the Stanley Cup awarded?|Ice hockey|Baseball|Basketball|Lacrosse
+SPO|2|In which sport would you do the Fosbury Flop?|High jump|Pole vault|Long jump|Hurdles
+SPO|2|How many holes are there in a full round of golf?|18|9|12|24
+SPO|2|Which country has won the most men's football World Cups?|Brazil|Germany|Italy|Argentina
+SPO|2|In which country were the first modern Olympics held, in 1896?|Greece|France|England|Italy
+SPO|3|What is the maximum break in snooker?|147|155|180|100
+SPO|3|What is the highest score with three darts?|180|170|201|150
+SPO|3|What is the highest possible checkout in darts?|170|180|160|201|This needs treble 20, treble 20 and the bullseye.
+SPO|3|What is a perfect score in ten-pin bowling?|300|200|250|360
+SPO|3|In bowling, what is it called to get three strikes in a row?|A turkey|A hat trick|A hat-dog|A triple|
+SPO|3|How many points is a touchdown worth in American football, before the extra point?|6|7|5|3
+SPO|3|How many players are on the field for one rugby union team?|15|13|11|18
+SPO|3|How many sets must a man win to take a Grand Slam tennis match?|3 of 5|2 of 3|4 of 7|5 of 9
+SPO|3|On which surface is the French Open played?|Clay|Grass|Hard court|Carpet
+SPO|3|Which colour is the jersey of the Tour de France race leader?|Yellow|Green|Red|Polka dot
+SPO|3|Which country hosted the first Winter Olympics in 1924?|France|Switzerland|Norway|Austria
+SPO|3|Who won the men's football World Cup in 2022?|Argentina|France|Croatia|Brazil
+SPO|3|Who won the men's football World Cup in 2014?|Germany|Argentina|Netherlands|Brazil
+SPO|3|Who won the men's football World Cup in 2010?|Spain|Netherlands|Germany|Uruguay
+SPO|3|Which country hosted the 2010 football World Cup?|South Africa|Brazil|Germany|Qatar
+SPO|3|Which country hosted the first football World Cup in 1930?|Uruguay|Brazil|Italy|Argentina
+SPO|3|Who scored the "Hand of God" goal in 1986?|Diego Maradona|Pele|Zinedine Zidane|Johan Cruyff
+SPO|3|Who has won the most Olympic gold medals ever?|Michael Phelps|Usain Bolt|Carl Lewis|Mark Spitz
+SPO|3|How many Olympic gold medals did Michael Phelps win?|23|18|28|14
+SPO|3|Who was the first gymnast to score a perfect 10 at the Olympics?|Nadia Comaneci|Olga Korbut|Simone Biles|Larisa Latynina
+SPO|3|Who scored 100 points in a single NBA game in 1962?|Wilt Chamberlain|Michael Jordan|Kobe Bryant|Bill Russell
+SPO|3|Which Ethiopian runner won the 1960 Olympic marathon barefoot?|Abebe Bikila|Mamo Wolde|Haile Gebrselassie|Miruts Yifter
+SPO|3|Which Ethiopian woman was the first black African woman to win Olympic gold, in the 10,000 m in 1992?|Derartu Tulu|Tirunesh Dibaba|Meseret Defar|Fatuma Roba
+SPO|3|Which sport is the Ashes series played in?|Cricket|Rugby|Golf|Tennis
+SPO|3|Which sport is the Ryder Cup played in?|Golf|Tennis|Polo|Cricket
+SPO|3|Which martial art comes from Japan and means "the gentle way"?|Judo|Karate|Taekwondo|Aikido
+SPO|3|Which country is the home of taekwondo?|South Korea|Japan|China|Thailand
+SPO|3|Which boxer was nicknamed "The Greatest"?|Muhammad Ali|Mike Tyson|Joe Frazier|Sugar Ray Leonard
+SPO|3|How many Grand Slam singles titles did Roger Federer win?|20|17|22|24
+SPO|3|How many Ballon d'Or awards has Lionel Messi won?|8|7|6|9
+TEC|1|What does CPU stand for?|Central Processing Unit|Computer Personal Unit|Central Program Utility|Core Power Unit
+TEC|2|What does HTML stand for?|HyperText Markup Language|HighText Machine Language|Hyper Transfer Markup Logic|Home Tool Markup Language
+TEC|2|What does USB stand for?|Universal Serial Bus|Unified System Bridge|Universal Storage Block|United Serial Box
+TEC|2|What does GPS stand for?|Global Positioning System|General Position Signal|Global Planet Satellite|Ground Positioning Service
+TEC|2|What does QR in QR code stand for?|Quick Response|Quality Reader|Quantum Record|Quick Read
+TEC|3|What does Wi-Fi stand for?|Nothing, it is a brand name|Wireless Fidelity|Wide Field|Wireless Finder|The name was made up by a marketing firm.
+TEC|3|The programming language Python is named after what?|Monty Python|A snake|A Greek myth|A Dutch town
+TEC|3|Which country was Bluetooth technology first developed in?|Sweden|Japan|United States|Finland|It was developed at Ericsson and named after the Danish king Harald Bluetooth.
+TEC|3|Who is often called the first computer programmer?|Ada Lovelace|Grace Hopper|Alan Turing|Charles Babbage
+TEC|3|Who proposed the famous test for machine intelligence in 1950?|Alan Turing|John von Neumann|Claude Shannon|Marvin Minsky
+TEC|3|Which company built Deep Blue, which beat Garry Kasparov in 1997?|IBM|Intel|Microsoft|Apple
+TEC|3|Which company's AlphaGo beat Lee Sedol in 2016?|DeepMind|OpenAI|Microsoft|Meta
+TEC|3|Which company created the Java language?|Sun Microsystems|Microsoft|Oracle|IBM|Oracle bought Sun later.
+TEC|3|In which year did the first iPhone go on sale?|2007|2005|2009|2010
+TEC|3|In which year was Google founded?|1998|1994|2001|2004
+TEC|3|In which year was Facebook founded?|2004|2001|2007|2009
+TEC|3|Who founded Microsoft with Bill Gates?|Paul Allen|Steve Wozniak|Larry Ellison|Steve Ballmer
+TEC|3|Which two people founded Google?|Larry Page and Sergey Brin|Bill Gates and Paul Allen|Jeff Bezos and Elon Musk|Mark Zuckerberg and Eduardo Saverin
+TEC|3|What symbol did Ray Tomlinson choose for email addresses?|@|#|&|%
+TEC|3|What is the decimal number 5 in binary?|101|110|100|111
+TEC|3|What is the decimal number 10 in binary?|1010|1001|1100|1110
+TEC|3|What is hexadecimal F in decimal?|15|16|14|255
+TEC|3|What does SSD stand for?|Solid State Drive|Super Speed Disk|System Storage Device|Solid Storage Data
+TEC|3|Which company owns Instagram?|Meta|Google|Snap|Microsoft
+CUL|2|Who painted The Starry Night?|Vincent van Gogh|Claude Monet|Paul Cezanne|Edvard Munch
+CUL|2|In which museum in Paris is the Mona Lisa?|The Louvre|Musee d'Orsay|Centre Pompidou|Orangerie
+CUL|2|Which festival is known as the Hindu festival of lights?|Diwali|Holi|Navratri|Eid
+CUL|2|Which Japanese art is the folding of paper?|Origami|Ikebana|Kintsugi|Bonsai
+CUL|3|Who painted The Scream?|Edvard Munch|Gustav Klimt|Egon Schiele|Francisco Goya
+CUL|3|Who painted Guernica?|Pablo Picasso|Salvador Dali|Joan Miro|Diego Rivera
+CUL|3|Who painted The Persistence of Memory with its melting clocks?|Salvador Dali|Rene Magritte|Max Ernst|Joan Miro
+CUL|3|Who painted Girl with a Pearl Earring?|Johannes Vermeer|Rembrandt|Frans Hals|Jan van Eyck
+CUL|3|Who painted The Birth of Venus?|Sandro Botticelli|Titian|Raphael|Caravaggio
+CUL|3|Who sculpted The Thinker?|Auguste Rodin|Michelangelo|Donatello|Constantin Brancusi
+CUL|3|Who sculpted the statue of David in Florence?|Michelangelo|Donatello|Bernini|Rodin
+CUL|3|Who designed the Sydney Opera House?|Jorn Utzon|Frank Gehry|Norman Foster|Renzo Piano
+CUL|3|Who designed the Guggenheim Museum in Bilbao?|Frank Gehry|Zaha Hadid|I. M. Pei|Le Corbusier
+CUL|3|Which city is the Sagrada Familia, designed by Gaudi, in?|Barcelona|Madrid|Seville|Valencia
+CUL|3|In which city is the Prado Museum?|Madrid|Barcelona|Lisbon|Paris
+CUL|3|In which city is the Uffizi Gallery?|Florence|Rome|Venice|Milan
+CUL|3|In which city is the Hermitage Museum?|Saint Petersburg|Moscow|Kyiv|Vienna
+CUL|3|Which art movement is Claude Monet linked to?|Impressionism|Cubism|Surrealism|Baroque
+CUL|3|Which two painters founded Cubism?|Picasso and Braque|Monet and Renoir|Dali and Miro|Matisse and Derain
+CUL|3|Which festival marks the end of Ramadan?|Eid al-Fitr|Eid al-Adha|Mawlid|Ashura
+CUL|3|In which country is the Day of the Dead a major celebration?|Mexico|Spain|Brazil|Peru
+CUL|3|In which Spanish town is the tomato-throwing festival La Tomatina held?|Bunol|Pamplona|Seville|Toledo
+CUL|3|Which Ethiopian festival marks the Finding of the True Cross?|Meskel|Timkat|Enkutatash|Genna
+CUL|3|Which Ethiopian festival marks Epiphany?|Timkat|Meskel|Genna|Fasika
+CUL|3|Which is the most spoken native language in the world?|Mandarin Chinese|English|Spanish|Hindi
+CUL|3|Which script is Hindi written in?|Devanagari|Bengali|Tamil|Gurmukhi
+CUL|3|Which religion was founded by Siddhartha Gautama?|Buddhism|Hinduism|Jainism|Sikhism
+CUL|3|Who founded Sikhism?|Guru Nanak|Guru Gobind Singh|Kabir|Ramanuja
+CUL|3|Which Nobel prize is awarded in Oslo, not Stockholm?|Peace|Literature|Physics|Medicine
+CUL|3|Which people perform the haka?|Maori|Aboriginal Australians|Samoans|Hawaiians|The haka is a Maori tradition from New Zealand.
+CUL|3|Which country is the traditional kilt from?|Scotland|Ireland|Wales|Germany
+CUL|3|Which dance comes from Brazil?|Samba|Tango|Salsa|Flamenco
+CUL|3|Which Ethiopian dance is known for its shoulder movements?|Eskista|Atan|Kunama|Bati
+AFR|2|Which is the longest river in Africa?|Nile|Congo|Niger|Zambezi
+AFR|2|Which is the highest mountain in Africa?|Kilimanjaro|Mount Kenya|Ras Dashen|Mount Stanley
+AFR|3|Which African country is the most populous?|Nigeria|Ethiopia|Egypt|DR Congo
+AFR|3|Which African country is the second most populous?|Ethiopia|Egypt|DR Congo|Tanzania
+AFR|3|Which African country has the most official languages, at 16?|Zimbabwe|South Africa|Nigeria|Kenya
+AFR|3|Which African country is completely surrounded by South Africa?|Lesotho|Eswatini|Botswana|Namibia
+AFR|3|Which was the first sub-Saharan country to gain independence from colonial rule after WWII, in 1957?|Ghana|Nigeria|Kenya|Senegal
+AFR|3|Who was the first African woman to win the Nobel Peace Prize?|Wangari Maathai|Ellen Johnson Sirleaf|Leymah Gbowee|Miriam Makeba
+AFR|3|Which is the deepest lake in Africa?|Lake Tanganyika|Lake Victoria|Lake Malawi|Lake Turkana
+AFR|3|Which country is the Okavango Delta in?|Botswana|Namibia|Zambia|Zimbabwe
+AFR|3|Which large island nation lies off the south-east coast of Africa?|Madagascar|Mauritius|Comoros|Seychelles
+AFR|3|Which city is the headquarters of the African Union?|Addis Ababa|Nairobi|Abuja|Accra
+AFR|3|Where do the Blue Nile and White Nile meet?|Khartoum|Cairo|Juba|Aswan
+AFR|3|From which Ethiopian lake does the Blue Nile flow?|Lake Tana|Lake Ziway|Lake Abaya|Lake Langano
+AFR|3|On which island was Nelson Mandela imprisoned for 18 years?|Robben Island|Zanzibar|Goree Island|Mozambique Island
+AFR|3|Who won the Nobel Peace Prize in 1984 for opposing apartheid?|Desmond Tutu|Nelson Mandela|Steve Biko|Albert Luthuli
+AFR|3|Which African country was formerly called Zaire?|DR Congo|Republic of the Congo|Angola|Uganda
+AFR|3|Which African country was formerly called Rhodesia?|Zimbabwe|Zambia|Malawi|Botswana
+AFR|3|Which country is the Serengeti National Park in?|Tanzania|Kenya|Uganda|Zambia
+AFR|3|Which African country defeated Italy at the Battle of Adwa in 1896?|Ethiopia|Egypt|Sudan|Eritrea
+AFR|3|Which Ethiopian emperor led the army at Adwa?|Menelik II|Tewodros II|Haile Selassie|Yohannes IV
+AFR|3|Which empire's pilgrim king Mansa Musa was famous for his gold?|Mali Empire|Songhai Empire|Ghana Empire|Kanem Empire
+AFR|3|Which country does Zanzibar belong to?|Tanzania|Kenya|Mozambique|Somalia
+TRK|1|Which is heavier: a kilo of feathers or a kilo of stones?|They weigh the same|The stones|The feathers|It depends on the feathers
+TRK|1|What colour is a polar bear's skin?|Black|White|Pink|Grey|The fur looks white but is clear, and the skin is black.
+TRK|1|Which ocean is the Bermuda Triangle in?|Atlantic|Pacific|Indian|Arctic
+TRK|1|Which is the only even prime number?|2|0|4|6
+TRK|1|What do you get if you mix blue and yellow paint?|Green|Orange|Purple|Brown
+TRK|1|Which animal is NOT a bird?|Bat|Eagle|Owl|Duck

@@ -61,7 +61,7 @@ class Session(
         get() = if (mode == Mode.SURVIVAL) lives <= 0 else asked >= DAILY_COUNT && answered
 
     /** Seconds allowed for the question being asked. Later questions are faster. */
-    fun timeLimit(): Float = if (mode == Mode.DAILY) 20f else (20f - asked * 0.35f).coerceAtLeast(11f)
+    fun timeLimit(): Float = if (mode == Mode.DAILY) 20f else (18f - asked * 0.3f).coerceAtLeast(10f)
 
     /** Points for the next right answer if it came right now, used to show the multiplier. */
     fun multiplier(): Float = 1f + 0.1f * minOf(streak, 10)
@@ -77,21 +77,22 @@ class Session(
     }
 
     private fun levelFor(n: Int): Int {
-        if (mode == Mode.DAILY) return if (n < 4) 1 else if (n < 8) 2 else 3
+        if (mode == Mode.DAILY) return if (n < 1) 1 else if (n < 5) 2 else 3
         val r = rnd.nextFloat()
         val w = when {
-            n < 4 -> floatArrayOf(0.75f, 0.25f, 0f)
-            n < 10 -> floatArrayOf(0.4f, 0.45f, 0.15f)
-            n < 20 -> floatArrayOf(0.2f, 0.45f, 0.35f)
-            else -> floatArrayOf(0.1f, 0.35f, 0.55f)
+            n < 3 -> floatArrayOf(0.4f, 0.45f, 0.15f)
+            n < 8 -> floatArrayOf(0.15f, 0.45f, 0.4f)
+            n < 15 -> floatArrayOf(0.05f, 0.35f, 0.6f)
+            else -> floatArrayOf(0.02f, 0.23f, 0.75f)
         }
         return if (r < w[0]) 1 else if (r < w[0] + w[1]) 2 else 3
     }
 
     private fun randomCategory(): Category {
         val pool = listOf(
-            Category.ETH, Category.ETH, Category.AFR, Category.WLD, Category.HIS, Category.SCI, Category.NAT,
-            Category.SPO, Category.CUL, Category.TEC, Category.NUM, Category.FLG,
+            Category.TRK, Category.TRK, Category.TRK, Category.WLD, Category.WLD, Category.HIS, Category.HIS,
+            Category.SCI, Category.SCI, Category.NAT, Category.SPO, Category.MOV, Category.MUS, Category.LIT,
+            Category.FOD, Category.CUL, Category.TEC, Category.AFR, Category.ETH, Category.NUM, Category.FLG,
         )
         return pool[rnd.nextInt(pool.size)]
     }

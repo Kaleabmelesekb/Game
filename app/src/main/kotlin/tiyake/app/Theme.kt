@@ -36,6 +36,11 @@ object T {
     val glassStrong = Color(0x33FFFFFF)
 
     fun category(c: Category): Color = when (c) {
+        Category.TRK -> Color(0xFFFF5470)
+        Category.MOV -> Color(0xFFFF9F5C)
+        Category.MUS -> Color(0xFFE879F9)
+        Category.LIT -> Color(0xFF7DD3FC)
+        Category.FOD -> Color(0xFFFACC15)
         Category.ETH -> Color(0xFF35D07F)
         Category.AFR -> Color(0xFFFFA94D)
         Category.WLD -> Color(0xFF4DB8FF)

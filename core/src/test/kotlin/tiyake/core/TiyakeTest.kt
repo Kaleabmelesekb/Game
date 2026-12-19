@@ -35,7 +35,7 @@ class TiyakeTest {
     }
 
     @Test fun everyWrittenTopicHasEnoughQuestions() {
-        for (c in listOf(Category.ETH, Category.AFR, Category.WLD, Category.HIS, Category.SCI, Category.NAT, Category.SPO, Category.CUL, Category.TEC)) {
+        for (c in Category.entries.filter { it != Category.NUM && it != Category.FLG }) {
             assertTrue("$c has ${bank.count(c)}", bank.count(c) >= 25)
             for (d in 1..3) assertTrue("$c difficulty $d", bank.rows(c).any { it.difficulty == d })
         }

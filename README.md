@@ -1,10 +1,10 @@
 # Tiyake
 
-Ethiopian trivia for Android. "Tiyake" is Amharic for "question".
+World trivia for Android, with extra Ethiopia. "Tiyake" is Amharic for "question". Hard, tricky questions.
 
 - **Play**: endless survival, three lives, harder questions as you go. Ten right in a row gives a life back.
 - **Daily 10**: ten questions, the same for everyone on the same date. Share your result as a row of green and red squares.
-- **Topics**: Ethiopia, Africa, World, History, Science, Nature, Sports, Culture, Tech, plus Numbers and Flags, which are made fresh every time.
+- **Topics**: Gotchas (tricky), World, History, Science, Nature, Sports, Film & TV, Music, Books & Words, Food & Drink, Culture, Tech, Africa, Ethiopia, plus Numbers and Flags, which are made fresh every time.
 - **Lifelines**: 50:50 twice and one Skip per run.
 - Offline. No permissions. Your best score and streak stay on the phone.
 

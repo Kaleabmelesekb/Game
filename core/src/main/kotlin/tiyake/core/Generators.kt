@@ -53,7 +53,9 @@ object Generators {
 
     private fun geography(cat: Category, diff: Int, rnd: Random, filter: (Country) -> Boolean): Question {
         val pool = Data.countries.filter(filter)
-        val kind = rnd.nextInt(3)
+        val kind = rnd.nextInt(5)
+        if (kind == 3) return notInRegion(cat, diff, rnd)
+        if (kind == 4) return landlocked(cat, diff, rnd)
         if (kind == 0) {
             val withCap = pool.filter { it.capital != null }
             val c = pick(withCap, rnd)
@@ -72,6 +74,35 @@ object Generators {
         val all = Data.countries.mapNotNull { it.currency }
         val wrong = distractors(c.currency!!, if (diff >= 2) withCur.map { it.currency!! } else all, rnd, 3, all)
         return build(cat, diff, "Which currency is used in ${c.name}?", c.currency, wrong, rnd)
+    }
+
+    // ------------------------------------------------------------ trick questions
+
+    /** Countries whose borders make the continent ambiguous: left out of "NOT in" questions. */
+    private val ambiguous = setOf("Turkey", "Russia", "Kazakhstan", "Egypt")
+
+    private val landlockedNames = setOf(
+        "Botswana", "Chad", "Ethiopia", "Malawi", "Mali", "Niger", "Rwanda", "South Sudan", "Uganda", "Zambia", "Zimbabwe",
+        "Austria", "Czechia", "Hungary", "Switzerland", "Afghanistan", "Mongolia", "Nepal", "Paraguay",
+    )
+
+    private fun notInRegion(cat: Category, diff: Int, rnd: Random): Question {
+        val region = if (cat == Category.AFR) "Africa" else listOf("Europe", "Asia", "Americas")[rnd.nextInt(3)]
+        val inside = Data.countries.filter { it.region == region && it.name !in ambiguous }.shuffled(rnd).take(3)
+        val outside = Data.countries.filter { it.region != region && it.name !in ambiguous }
+        val odd = pick(outside, rnd)
+        val label = if (region == "Americas") "the Americas" else region
+        return build(cat, maxOf(diff, 2), "Which of these countries is NOT in $label?", odd.name, inside.map { it.name }, rnd)
+    }
+
+    private fun landlocked(cat: Category, diff: Int, rnd: Random): Question {
+        val africa = cat == Category.AFR
+        val pool = Data.countries.filter { (it.region == "Africa") == africa && it.name != "Kazakhstan" }
+        val locked = pool.filter { it.name in landlockedNames }
+        val coastal = pool.filter { it.name !in landlockedNames }
+        val right = pick(locked, rnd)
+        val wrong = coastal.shuffled(rnd).take(3).map { it.name }
+        return build(cat, maxOf(diff, 2), "Which of these countries is landlocked?", right.name, wrong, rnd)
     }
 
     // -------------------------------------------------------------------- flags

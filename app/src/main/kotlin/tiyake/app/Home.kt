@@ -71,7 +71,7 @@ fun HomeScreen(
             }
             item {
                 Text(
-                    "Selam. How far can you get?",
+                    "How far can you get?",
                     color = T.ink,
                     fontSize = 32.sp,
                     lineHeight = 36.sp,

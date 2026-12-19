@@ -1,15 +1,20 @@
 package tiyake.core
 
 enum class Category(val code: String, val title: String, val blurb: String) {
-    ETH("ETH", "Ethiopia", "Land of origins"),
-    AFR("AFR", "Africa", "54 countries, one continent"),
-    WLD("WLD", "World", "Capitals, seas, borders"),
-    HIS("HIS", "History", "Who, when, why"),
+    TRK("TRK", "Gotchas", "Trick questions. Read twice."),
+    WLD("WLD", "World", "Places, borders, oddities"),
+    HIS("HIS", "History", "Who, when, and what really happened"),
     SCI("SCI", "Science", "Atoms to galaxies"),
-    NAT("NAT", "Nature", "Animals and plants"),
-    SPO("SPO", "Sports", "Pitch, track and court"),
-    CUL("CUL", "Culture", "Art, music, words, food"),
+    NAT("NAT", "Nature", "Animals, plants, planet"),
+    SPO("SPO", "Sports", "Records, rules, rivalries"),
+    MOV("MOV", "Film & TV", "Screens big and small"),
+    MUS("MUS", "Music", "Songs, bands, instruments"),
+    LIT("LIT", "Books & Words", "Authors and word origins"),
+    FOD("FOD", "Food & Drink", "Kitchens around the world"),
+    CUL("CUL", "Art & Culture", "Paintings, customs, ideas"),
     TEC("TEC", "Tech", "Bits, apps and inventors"),
+    AFR("AFR", "Africa", "54 countries, one continent"),
+    ETH("ETH", "Ethiopia", "Land of origins"),
     NUM("NUM", "Numbers", "Fresh sums every time"),
     FLG("FLG", "Flags", "Know the flag, name the country");
 
